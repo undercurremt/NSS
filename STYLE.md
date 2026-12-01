@@ -59,8 +59,9 @@ Intro paragraph: what we know from earlier lessons, what this one adds.
   what the evidence shows, one sentence on what holds and what does not. Fair to both sides; full treatment in Part X.
 - **Observation sections** only when the observation is safe, simple and actually shows the mechanism
   (e.g. feeling the pulse change with breathing). No breath-holding, neck pressure or anything that provokes symptoms.
-- **Figures:** inline SVG (`currentColor`, Bulgarian labels, `<figcaption>`) when a pathway or a curve is easier
-  to see than to read.
+- **Figures:** a separate SVG file next to the lesson (`part-NN/fig-NNN-name.svg`, white background, fixed dark
+  colours, Bulgarian labels), embedded as `![alt text](fig-NNN-name.svg)` with an italic caption line below.
+  No inline `<svg>` in the Markdown: GitHub and many Markdown viewers show it as raw code.
 - **Answers hidden** in `<details>`; questions in `<summary>`.
 - **Cross-references** use v3.0 numbers from `curriculum.yaml`; the header lines mirror its prerequisites/related.
 - **Sources:** standard textbooks, recent reviews and key primary studies; full bibliographic data with DOI.

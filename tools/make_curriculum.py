@@ -166,6 +166,10 @@ L('motiv', 'Approach, Avoidance and Reward', 'Мотивация, желание
 L('emoreg', 'Emotion Regulation', 'Регулация на емоциите',
   'По какви пътища — телесни и мисловни — може да се промени една емоционална реакция?', ['bodyfb', 'pfc'], ['breathpractice', 'buffer'], ['077'])
 
+L('capacity', 'Capacity Under Load: Why We Cope One Day and Snap the Next', 'Регулаторен капацитет и натоварване',
+  'Защо понякога имаме ресурс да се справим, а при натрупан стрес, умора или недоспиване избухваме мигновено — какво се случва в мозъка и тялото?',
+  ['emoreg', 'arousal', 'prolonged', 'daily'], ['transitions', 'load', 'differ'], [], lenses=['Deb Dana', 'Siegel (window of tolerance)'])
+
 part('VIII', 'Learning and Change', 'Учене и промяна')
 L('plast', 'Experience Changes the Nervous System', 'Зависима от опита пластичност',
   'Как преживяванията променят нервните вериги?', ['insula'], ['sensper'], ['078'])

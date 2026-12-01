@@ -12,7 +12,7 @@ Reference lesson: `part-01/lesson_008_the_vagus_nerve.md`.
 
 **Основна концепция:** …  
 **Предпоставки:** Lessons NNN — Title, …        (omit if none)  
-**Напречни връзки:** Lessons NNN, NNN           (omit if none)
+**Свързани уроци:** Lessons NNN, NNN             (omit if none)
 
 ---
 

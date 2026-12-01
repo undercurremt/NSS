@@ -49,6 +49,9 @@ Intro paragraph: what we know from earlier lessons, what this one adds.
 - **No clinical detail for its own sake.** Leave out anatomy and pharmacology that does not serve the main idea
   (receptor subtypes, ion channels, nucleus names beyond the one or two the lesson needs). No „За желаещите“ folds.
   Name a structure only when later lessons build on it, and explain it in plain words.
+- **Decode the scene.** After the mechanism, one section walks back through the opening scene sensation by
+  sensation (pulse, breath, stomach, muscles, appetite…): what happens in the body, *why* it happens (its function),
+  and on what time scale (seconds for nerves, minutes for hormones). Say plainly where a mechanism is not fully known.
 - **Order: scene → mechanism → name.** Start from something the reader can picture or feel, then explain how it
   works, then give it its scientific name. Reuse the opening scene later in the lesson.
 - **Prose, fewer headings.** 6–9 `##` sections; `###` only when a section has two clearly separate parts.

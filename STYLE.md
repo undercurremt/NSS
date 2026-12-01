@@ -43,11 +43,12 @@ Intro paragraph: what we know from earlier lessons, what this one adds.
   chemicals, what each does, in what order and on what time scale. Do not interpret what a reaction "means" about a
   person, do not give therapy or self-help advice, do not diagnose. Feelings are described through what the body does.
 - **Plain language first.** Every technical term is explained in ordinary Bulgarian the first time it appears, with the
-  English (or Latin) term once in parentheses: „блуждаещ нерв (vagus nerve)“. Prefer the everyday word when it is
+  English (or Latin) term once in parentheses: „блуждаещ нерв (vagus nerve)“. Standard terms the reader already
+  knows from earlier lessons (e.g. аферентни/еферентни) are reconnected explicitly, not silently replaced by synonyms. Prefer the everyday word when it is
   accurate („пулс“, not „сърдечна честота“, unless the distinction matters).
-- **Depth goes into folds.** Anatomical detail beyond what the main argument needs (nucleus names, fibre types,
-  receptor subtypes) goes into
-  `<details><summary><b>За желаещите:</b> …</summary> … </details>` with blank lines inside the block.
+- **No clinical detail for its own sake.** Leave out anatomy and pharmacology that does not serve the main idea
+  (receptor subtypes, ion channels, nucleus names beyond the one or two the lesson needs). No „За желаещите“ folds.
+  Name a structure only when later lessons build on it, and explain it in plain words.
 - **Order: scene → mechanism → name.** Start from something the reader can picture or feel, then explain how it
   works, then give it its scientific name. Reuse the opening scene later in the lesson.
 - **Prose, fewer headings.** 6–9 `##` sections; `###` only when a section has two clearly separate parts.

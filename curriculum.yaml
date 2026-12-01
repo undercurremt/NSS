@@ -1,4 +1,4 @@
-# Course curriculum — Nervous System Master Curriculum v3.0 (restructured from v2.0: 108 -> 105 lessons).
+# Course curriculum — Nervous System Master Curriculum v3.0 (restructured from v2.0: 108 -> 108 lessons).
 # Single source of truth for part/lesson titles, core concepts, guiding questions, prerequisites and related lessons.
 # `v2` lists the v2.0 lesson numbers each lesson was built from (empty = new lesson).
 # `polyvagal_view: true` = the lesson has a short section on what polyvagal theory says about this topic.
@@ -102,7 +102,7 @@ parts:
     related:
     - '009'
     - '037'
-    - '098'
+    - '101'
     polyvagal_view: true
     v2:
     - '006'
@@ -114,7 +114,7 @@ parts:
     - '008'
     related:
     - '015'
-    - '100'
+    - '103'
     polyvagal_view: true
     v2: []
   - id: '010'
@@ -149,7 +149,7 @@ parts:
     related:
     - '014'
     - '026'
-    - '103'
+    - '106'
     polyvagal_view: false
     v2:
     - '009'
@@ -176,7 +176,7 @@ parts:
     - '013'
     related:
     - '015'
-    - '098'
+    - '101'
     polyvagal_view: true
     v2:
     - '012'
@@ -243,7 +243,7 @@ parts:
     - '018'
     related:
     - '020'
-    - '101'
+    - '104'
     polyvagal_view: true
     v2:
     - '019'
@@ -264,7 +264,7 @@ parts:
     prerequisites:
     - '020'
     related:
-    - '101'
+    - '104'
     polyvagal_view: true
     v2: []
   - id: '022'
@@ -403,7 +403,7 @@ parts:
     prerequisites:
     - '031'
     related:
-    - '103'
+    - '106'
     polyvagal_view: false
     v2:
     - '038'
@@ -441,7 +441,7 @@ parts:
     - '034'
     related:
     - '069'
-    - '103'
+    - '106'
     polyvagal_view: false
     v2:
     - '041'
@@ -549,7 +549,7 @@ parts:
     - '003'
     related:
     - '045'
-    - '103'
+    - '106'
     polyvagal_view: false
     v2:
     - '053'
@@ -635,8 +635,8 @@ parts:
     - '034'
     - '049'
     related:
-    - '103'
-    - '098'
+    - '106'
+    - '101'
     polyvagal_view: true
     v2:
     - '060'
@@ -649,7 +649,7 @@ parts:
     - '051'
     related:
     - '075'
-    - '088'
+    - '089'
     polyvagal_view: true
     v2: []
   - id: '053'
@@ -694,7 +694,7 @@ parts:
     - '055'
     related:
     - '058'
-    - '098'
+    - '101'
     polyvagal_view: true
     v2:
     - '064'
@@ -706,7 +706,7 @@ parts:
     - '017'
     - '055'
     related:
-    - '098'
+    - '101'
     polyvagal_view: true
     v2: []
   - id: '058'
@@ -717,7 +717,7 @@ parts:
     - '056'
     - '057'
     related:
-    - '104'
+    - '107'
     polyvagal_view: true
     v2: []
   - id: '059'
@@ -750,7 +750,7 @@ parts:
     - '060'
     related:
     - '023'
-    - '094'
+    - '095'
     polyvagal_view: false
     v2:
     - '068'
@@ -779,7 +779,7 @@ parts:
     - '062'
     - '053'
     related:
-    - '104'
+    - '107'
     polyvagal_view: false
     v2: []
   - id: '064'
@@ -802,7 +802,7 @@ parts:
     - '064'
     - '012'
     related:
-    - '098'
+    - '101'
     polyvagal_view: true
     v2:
     - '073'
@@ -835,7 +835,7 @@ parts:
     prerequisites:
     - '067'
     related:
-    - '076'
+    - '077'
     polyvagal_view: false
     v2:
     - '076'
@@ -848,7 +848,7 @@ parts:
     - '035'
     related:
     - '023'
-    - '094'
+    - '095'
     polyvagal_view: false
     v2:
     - '077'
@@ -863,7 +863,7 @@ parts:
     prerequisites:
     - '032'
     related:
-    - '085'
+    - '086'
     polyvagal_view: false
     v2:
     - '078'
@@ -919,11 +919,24 @@ parts:
     - '074'
     related:
     - '052'
-    - '094'
+    - '095'
     polyvagal_view: true
     v2:
     - '084'
   - id: '076'
+    title: 'When Effort Fails: Futility and Adaptation'
+    concept: Научена безпомощност (преразгледана) и адаптация
+    question: Какво става в мозъка и тялото, когато усилията не променят нищо, и как се научава, че имаме контрол?
+    prerequisites:
+    - '075'
+    - '035'
+    related:
+    - '058'
+    - '056'
+    - '100'
+    polyvagal_view: false
+    v2: []
+  - id: '077'
     title: Learning from Reward
     concept: Учене чрез награда
     question: Как резултатите от действията ни променят бъдещото поведение?
@@ -934,22 +947,22 @@ parts:
     polyvagal_view: false
     v2:
     - '085'
-  - id: '077'
+  - id: '078'
     title: Habits
     concept: Формиране на навици
     question: Как повторените действия стават автоматични?
     prerequisites:
-    - '076'
+    - '077'
     related: []
     polyvagal_view: false
     v2:
     - '087'
-  - id: '078'
+  - id: '079'
     title: Behavioral Flexibility
     concept: Поведенческа гъвкавост
     question: Как мозъкът превключва, когато старите отговори вече не вършат работа?
     prerequisites:
-    - '077'
+    - '078'
     - '035'
     related: []
     polyvagal_view: false
@@ -959,7 +972,7 @@ parts:
   roman: VIII
   title: Development Across the Lifespan
   lessons:
-  - id: '079'
+  - id: '080'
     title: Before Birth
     concept: Пренатално развитие на автономната регулация
     question: Как се изграждат автономните пътища и регулацията преди раждането?
@@ -971,89 +984,89 @@ parts:
     v2:
     - '089'
     - '090'
-  - id: '080'
+  - id: '081'
     title: Adaptation at Birth
     concept: Физиологична адаптация при раждане
     question: Какво трябва да превключи в тялото на бебето в първите минути след раждането?
     prerequisites:
-    - '079'
+    - '080'
     related: []
     polyvagal_view: false
     v2:
     - '091'
-  - id: '081'
+  - id: '082'
     title: The Infant’s Regulation
     concept: Автономна регулация при кърмачето
     question: Как регулира тялото си бебето и защо зависи толкова от възрастния?
     prerequisites:
-    - '080'
+    - '081'
     related:
-    - '093'
+    - '094'
     polyvagal_view: true
     v2:
     - '092'
-  - id: '082'
+  - id: '083'
     title: Maturation of Heart and Breath Control
     concept: Съзряване на сърдечно-дихателната регулация
     question: Как се развиват контролът на сърцето и дишането и дихателната синусова аритмия след раждането?
     prerequisites:
-    - '081'
+    - '082'
     - '019'
     related:
-    - '101'
+    - '104'
     polyvagal_view: true
     v2:
     - '093'
-  - id: '083'
+  - id: '084'
     title: Early Reflexes and Sensory-Motor Development
     concept: Ранни рефлекси и сензомоторно развитие
     question: Какво показват ранните рефлекси и как движението участва в развитието на регулацията?
     prerequisites:
-    - '081'
+    - '082'
     related: []
     polyvagal_view: false
     v2:
     - '094'
     - '095'
-  - id: '084'
+  - id: '085'
     title: Temperament
     concept: Темперамент и физиологична реактивност
     question: Защо децата се раждат с различна реактивност и колко устойчиви са тези разлики?
     prerequisites:
-    - '081'
+    - '082'
     related: []
     polyvagal_view: false
     v2:
     - '096'
-  - id: '085'
+  - id: '086'
     title: Sensitive Periods
     concept: Чувствителни периоди
     question: Има ли периоди, в които опитът оставя по-дълбоки следи, и какво означава това?
     prerequisites:
     - '070'
-    - '084'
+    - '085'
     related: []
     polyvagal_view: false
     v2:
     - '097'
-  - id: '086'
+  - id: '087'
     title: Development of Self-Regulation
     concept: Развитие на саморегулацията
     question: Как детето преминава от регулация чрез другите към саморегулация?
     prerequisites:
-    - '085'
-    - '081'
+    - '086'
+    - '082'
     related:
-    - '093'
+    - '094'
     polyvagal_view: false
     v2:
     - '098'
-  - id: '087'
+  - id: '088'
     title: Adolescence, Adulthood and Aging
     concept: Автономна регулация през живота
     question: Как се променя автономната регулация в юношеството, зрелостта и старостта?
     prerequisites:
-    - '086'
+    - '087'
     - '020'
     related: []
     polyvagal_view: false
@@ -1062,200 +1075,224 @@ parts:
   roman: IX
   title: Social Regulation
   lessons:
-  - id: '088'
+  - id: '089'
     title: Social Signals and the Body
     concept: Социални сигнали и физиологични реакции
     question: Как присъствието и поведението на другите променят телесното ни състояние?
     prerequisites:
     - '052'
     related:
-    - '098'
+    - '101'
     polyvagal_view: true
     v2:
     - '099'
-  - id: '089'
+  - id: '090'
     title: Voice, Face and Gaze
     concept: Глас, лице и поглед
     question: Как интонацията, изражението и погледът носят сигнали за безопасност или заплаха?
     prerequisites:
-    - '088'
+    - '089'
     related:
-    - '098'
+    - '101'
     polyvagal_view: true
     v2:
     - '100'
     - '101'
-  - id: '090'
+  - id: '091'
     title: Affective Touch and Oxytocin
     concept: Афективно докосване и окситоцин
     question: Какво прави бавното докосване в тялото и какво наистина знаем за окситоцина?
     prerequisites:
-    - '088'
+    - '089'
     related:
-    - '093'
+    - '094'
     polyvagal_view: false
     v2: []
-  - id: '091'
+  - id: '092'
     title: Attachment
     concept: Привързаност и търсене на близост
     question: Какво е привързаността биологично и защо търсим близост при стрес?
     prerequisites:
-    - '088'
-    - '081'
+    - '089'
+    - '082'
     related: []
     polyvagal_view: false
     v2:
     - '102'
-  - id: '092'
+  - id: '093'
     title: Caregiver Responsiveness
     concept: Отзивчивост на грижещия се
     question: Как отговорите на възрастния оформят регулацията на детето?
     prerequisites:
-    - '091'
+    - '092'
     related: []
     polyvagal_view: false
     v2:
     - '103'
-  - id: '093'
+  - id: '094'
     title: Co-Regulation in Infancy
     concept: Ранна ко-регулация
     question: Как тялото на възрастния буквално регулира тялото на бебето?
     prerequisites:
-    - '092'
+    - '093'
     related:
-    - '094'
-    - '104'
+    - '095'
+    - '107'
     polyvagal_view: true
     v2:
     - '104'
-  - id: '094'
+  - id: '095'
     title: 'Co-Regulation in Adults: Social Buffering'
     concept: Социално буфериране на стреса
     question: Защо присъствието на близък човек намалява стресовата реакция при възрастни?
     prerequisites:
-    - '093'
+    - '094'
     - '050'
     related:
     - '061'
     polyvagal_view: true
     v2:
     - '105'
-  - id: '095'
+  - id: '096'
     title: Mismatch and Repair
     concept: Разминаване и възстановяване на контакта
     question: Защо разминаванията в общуването са нормални и какво се случва в тялото при възстановяването?
     prerequisites:
-    - '093'
+    - '094'
     related: []
     polyvagal_view: false
     v2:
     - '106'
-  - id: '096'
+  - id: '097'
     title: Interpersonal Synchrony
     concept: Междуличностна синхронност
     question: Синхронизират ли се телата на хората при взаимодействие и какво означава това?
     prerequisites:
-    - '094'
+    - '095'
     related:
-    - '104'
+    - '107'
     polyvagal_view: false
     v2:
     - '107'
-  - id: '097'
+  - id: '098'
+    title: Play
+    concept: Игра
+    question: Каква е биологията на играта и защо тя е важна за регулацията и развитието?
+    prerequisites:
+    - '089'
+    - '068'
+    related:
+    - '100'
+    - '097'
+    polyvagal_view: false
+    v2: []
+  - id: '099'
     title: Social Threat and Exclusion
     concept: Социална заплаха и изключване
     question: Как тялото реагира на отхвърляне и оценка от другите?
     prerequisites:
-    - '088'
+    - '089'
     - '048'
     related:
     - '047'
     polyvagal_view: false
     v2:
     - '108'
+  - id: '100'
+    title: Neufeld’s Developmental Model Through a Biological Lens
+    concept: Моделът на Ньофелд и биологията
+    question: Какво стои биологично зад понятията на Ньофелд — аларма, фрустрация, защитно отдръпване, търсене на близост?
+    prerequisites:
+    - '092'
+    - '098'
+    - '076'
+    related:
+    - '107'
+    polyvagal_view: false
+    v2: []
 - number: 10
   roman: X
   title: Polyvagal Theory Examined
   lessons:
-  - id: '098'
+  - id: '101'
     title: 'Polyvagal Theory: What It Actually Claims'
     concept: Твърденията на поливагалната теория
     question: Какво точно твърди поливагалната теория и кои части са проверими?
     prerequisites:
-    - '088'
+    - '089'
     - '056'
     related:
-    - '102'
+    - '105'
     polyvagal_view: true
     v2: []
-  - id: '099'
+  - id: '102'
     title: The Evolutionary Claim
     concept: Вагусът и контролът на сърцето при гръбначните
     question: Наистина ли бозайниците имат „нов“ вагус, а влечугите — само „стар“?
     prerequisites:
-    - '098'
+    - '101'
     - '009'
     related:
-    - '100'
+    - '103'
     polyvagal_view: true
     v2: []
-  - id: '100'
+  - id: '103'
     title: 'The Anatomical Claim: Two Vagal Systems?'
     concept: Двата вагусови източника и тяхната роля
     question: Отговаря ли разделението „вентрален/дорзален вагус“ на това, което знаем за ядрата и влакната?
     prerequisites:
-    - '099'
+    - '102'
     related:
     - '055'
     - '057'
     polyvagal_view: true
     v2: []
-  - id: '101'
+  - id: '104'
     title: 'The Measurement Claim: RSA as a Window on Safety'
     concept: Дихателната синусова аритмия като показател
     question: Показва ли дихателната синусова аритмия дали човек е в „социално ангажирано“ състояние?
     prerequisites:
-    - '100'
+    - '103'
     - '021'
     related: []
     polyvagal_view: true
     v2: []
-  - id: '102'
+  - id: '105'
     title: 'The Debate: Critiques and Responses'
     concept: Научният спор
     question: Какво казват критиците през 2023–2026 г., как отговаря Поргес и какво остава неразрешено?
     prerequisites:
-    - '101'
+    - '104'
     related: []
     polyvagal_view: true
     v2: []
-  - id: '103'
+  - id: '106'
     title: Alternative Models
     concept: Алтернативни модели
     question: Как обясняват същите наблюдения моделът на невровисцерална интеграция, защитната каскада и предиктивният подход?
     prerequisites:
-    - '102'
+    - '105'
     - '051'
     - '044'
     related: []
     polyvagal_view: true
     v2: []
-  - id: '104'
+  - id: '107'
     title: Deb Dana’s Applied Model Through a Physiological Lens
     concept: Практическият модел на Деб Дана
     question: Как стълбицата на състоянията, „glimmers“ и картографирането се отнасят към физиологията?
     prerequisites:
-    - '103'
-    - '093'
+    - '106'
+    - '094'
     related: []
     polyvagal_view: true
     v2: []
-  - id: '105'
+  - id: '108'
     title: 'Observing Through the Lens: What Holds Up'
     concept: Какво остава
     question: Как да наблюдаваш състоянията на нервната система точно, като знаеш кое е механизъм и кое е метафора?
     prerequisites:
-    - '104'
+    - '107'
     related: []
     polyvagal_view: true
     v2: []

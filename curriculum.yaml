@@ -101,8 +101,9 @@ parts:
     - '007'
     related:
     - '009'
-    - '041'
+    - '022'
     - '033'
+    - '043'
     polyvagal_view: true
     v2:
     - '006'

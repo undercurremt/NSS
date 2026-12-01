@@ -26,7 +26,7 @@ L('symp', 'The Sympathetic Nervous System', 'Симпатикова нервна
 L('para', 'The Parasympathetic Nervous System', 'Парасимпатикова нервна система',
   'Как е устроен парасимпатиковият дял и защо не е просто „почивка и храносмилане“?', ['aff', 'symp'], ['vagus'], ['005'])
 L('vagus', 'The Vagus Nerve', 'Блуждаещ нерв',
-  'Какво пренася вагусът и защо повечето му влакна са сетивни?', ['para'], ['nuclei', 'immune', 'debate'], ['006'], pvt=True)
+  'Какво пренася вагусът и защо повечето му влакна са сетивни?', ['para'], ['nuclei', 'neuroception', 'debate', 'intero'], ['006'], pvt=True)
 L('nuclei', 'The Two Vagal Motor Nuclei', 'Nucleus ambiguus и дорзално моторно ядро',
   'Откъде тръгват вагусовите команди към сърцето и червата и с какво се различават двата източника?',
   ['vagus'], ['hr', 'ventral', 'dorsal'], [], pvt=True)

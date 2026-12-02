@@ -3,7 +3,7 @@
 The reader is curious and wants depth, but is not a doctor, physiologist or therapist.
 Every lesson answers one question: **what actually happens in the body, and why**. Biology, not analysis.
 
-Reference lesson: `part-01/lesson_008_the_vagus_nerve.md`.
+Reference lesson: `part-01/lesson_007_the_vagus_nerve.md`.
 
 ## Skeleton
 

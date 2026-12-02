@@ -37,7 +37,21 @@ Intro paragraph: what we know from earlier lessons, what this one adds.
 ## Източници
 ```
 
-## Rules
+## Core principle: from the body to the event
+
+The reader learns to go **from a bodily sensation to its physical causes**, so that he can judge for himself what a
+given event did to him (startled him, frightened him, left him with no way out). Never the reverse.
+
+- **Causes are what the body registers, not events.** Write „когато тялото регистрира заплаха / студ / спад на
+  кръвното налягане / нужда от повече кислород …“, like „когато скунксът се почувства застрашен, изпуска миризма“.
+  Do not name a specific situation as *the* cause of a sensation.
+- **One sensation, all its causes.** The same sensation can come from different things the body registers
+  (cold hands: threat, cold, rising fever, falling blood pressure). Show each cause with its own physical chain.
+- **Concrete situations only as illustrations**, clearly marked as one example among many; never subjective or
+  interpersonal situations (no „неприятен разговор“, „критика“).
+- **Precise physical language.** Describe what the body physically does („сърцето бие по-бързо и по-силно“),
+  not figures of speech („сърцето подскача“, „стомахът се обръща“). A common expression may be quoted once and
+  then explained.
 
 - **Biology, not analysis.** Explain the chain of physical events: which receptors, nerves, brain regions and
   chemicals, what each does, in what order and on what time scale. Do not interpret what a reaction "means" about a
@@ -49,9 +63,9 @@ Intro paragraph: what we know from earlier lessons, what this one adds.
 - **No clinical detail for its own sake.** Leave out anatomy and pharmacology that does not serve the main idea
   (receptor subtypes, ion channels, nucleus names beyond the one or two the lesson needs). No „За желаещите“ folds.
   Name a structure only when later lessons build on it, and explain it in plain words.
-- **Decode the scene.** After the mechanism, one section walks back through the opening scene sensation by
-  sensation (pulse, breath, stomach, muscles, appetite…): what happens in the body, *why* it happens (its function),
-  and on what time scale (seconds for nerves, minutes for hormones). Say plainly where a mechanism is not fully known.
+- **Sensation by sensation.** Where a lesson involves bodily sensations, each one gets: what the body registered,
+  the physical chain (which nerve, substance, muscle or vessel, what changes), why it is useful, and how fast
+  (seconds for nerves, minutes for hormones). Say plainly where a mechanism is not fully known.
 - **Order: scene → mechanism → name.** Start from something the reader can picture or feel, then explain how it
   works, then give it its scientific name. Reuse the opening scene later in the lesson.
 - **Prose, fewer headings.** 6–9 `##` sections; `###` only when a section has two clearly separate parts.

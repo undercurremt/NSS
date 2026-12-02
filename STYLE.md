@@ -20,7 +20,7 @@ Reference lesson: `part-01/lesson_007_the_vagus_nerve.md`.
 
 Intro paragraph: what we know from earlier lessons, what this one adds.
 
-## 1. … (a concrete everyday scene: a named person, a real situation)
+## 1. … (opening: what the body does when it registers X — no named person, no subjective situation)
 ## 2. … (the mechanism, step by step: signal → where it goes → what changes → how fast)
 ## 3. …
 ## N. Какво можеш да забележиш     (optional: a safe, simple observation that shows the mechanism)
@@ -66,8 +66,8 @@ given event did to him (startled him, frightened him, left him with no way out).
 - **Sensation by sensation.** Where a lesson involves bodily sensations, each one gets: what the body registered,
   the physical chain (which nerve, substance, muscle or vessel, what changes), why it is useful, and how fast
   (seconds for nerves, minutes for hormones). Say plainly where a mechanism is not fully known.
-- **Order: scene → mechanism → name.** Start from something the reader can picture or feel, then explain how it
-  works, then give it its scientific name. Reuse the opening scene later in the lesson.
+- **Order: body → mechanism → name.** Start from what the body does when it registers something, then explain how
+  it works, then give it its scientific name.
 - **Prose, fewer headings.** 6–9 `##` sections; `###` only when a section has two clearly separate parts.
   No one-line fragments, no lists where a paragraph reads better.
 - **Certainty in words, once.** No per-sentence evidence tags. Where it matters, say it plainly:

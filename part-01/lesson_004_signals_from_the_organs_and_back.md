@@ -1,7 +1,7 @@
 # Lesson 004 — Signals from the Organs and Back
 
 **Основна концепция:** Аферентни и еферентни сигнали  
-**Предпоставки:** Lesson 001 — What Is Autonomic Regulation?  
+**Предпоставки:** Lesson 001 — The Autonomic Nervous System  
 **Свързани уроци:** Lesson 052
 
 ---

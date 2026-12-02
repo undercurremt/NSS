@@ -1,6 +1,6 @@
-# Lesson 001 — What Is Autonomic Regulation?
+# Lesson 001 — The Autonomic Nervous System
 
-**Основна концепция:** Автономна регулация
+**Основна концепция:** Автономна нервна система
 
 ---
 

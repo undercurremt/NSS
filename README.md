@@ -20,7 +20,7 @@
 
 | Част | Тема | Уроци | Започни от |
 |---|---|---|---|
-| I | Основи: как тялото се регулира само | 001–008 | [001 What Is Autonomic Regulation?](part-01/lesson_001_what_is_autonomic_regulation.md) |
+| I | Основи: как тялото се регулира само | 001–008 | [001 The Autonomic Nervous System](part-01/lesson_001_the_autonomic_nervous_system.md) |
 | II | Сърце и дишане | 009–013 | [009 Autonomic Control of Heart Rate](part-02/lesson_009_autonomic_control_of_heart_rate.md) |
 | III | Състоянията на нервната система | 014–023 | [014 Neuroception](part-03/lesson_014_neuroception.md) |
 | IV | Телесните усещания | 024–046 | [024 The Heart Beats Faster and Harder](part-04/lesson_024_heart_faster_and_harder.md) |

@@ -1,7 +1,7 @@
 # Lesson 002 — Homeostasis, Feedback and Reflexes
 
 **Основна концепция:** Хомеостаза, обратна връзка и автономни рефлекси  
-**Предпоставки:** Lesson 001 — What Is Autonomic Regulation?  
+**Предпоставки:** Lesson 001 — The Autonomic Nervous System  
 **Свързани уроци:** Lesson 042
 
 ---

@@ -1,6 +1,6 @@
 * [Начало](/)
 * **Част I — Основи: как тялото се регулира само**
-  * [001 What Is Autonomic Regulation?](/part-01/lesson_001_what_is_autonomic_regulation.md)
+  * [001 The Autonomic Nervous System](/part-01/lesson_001_the_autonomic_nervous_system.md)
   * [002 Homeostasis, Feedback and Reflexes](/part-01/lesson_002_homeostasis_feedback_reflexes.md)
   * [003 Anticipation and Allostasis](/part-01/lesson_003_anticipation_and_allostasis.md)
   * [004 Signals from the Organs and Back](/part-01/lesson_004_signals_from_the_organs_and_back.md)

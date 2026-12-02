@@ -11,7 +11,7 @@ def L(key, title, concept, question, pre=(), rel=(), v2=(), pvt=False, lenses=()
                          pre=list(pre), rel=list(rel), v2=list(v2), pvt=pvt, lenses=list(lenses)))
 
 part('I', 'Foundations: How the Body Regulates Itself', 'Основи: как тялото се регулира само')
-L('ans', 'What Is Autonomic Regulation?', 'Автономна регулация',
+L('ans', 'The Autonomic Nervous System', 'Автономна нервна система',
   'Какво прави автономната нервна система, с какво се различава от управлението на мускулите и защо тялото не може без нея?', v2=['001', '002'])
 L('homeo', 'Homeostasis, Feedback and Reflexes', 'Хомеостаза, обратна връзка и автономни рефлекси',
   'Как тялото открива отклонение и го коригира автоматично?', ['ans'], ['s_dizzy'], ['027', '028', '010', '011'])

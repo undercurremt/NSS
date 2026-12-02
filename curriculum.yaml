@@ -14,8 +14,8 @@ parts:
   title: 'Foundations: How the Body Regulates Itself'
   lessons:
   - id: '001'
-    title: What Is Autonomic Regulation?
-    concept: Автономна регулация
+    title: The Autonomic Nervous System
+    concept: Автономна нервна система
     question: Какво прави автономната нервна система, с какво се различава от управлението на мускулите и защо тялото не може без нея?
     prerequisites: []
     related: []

@@ -76,6 +76,10 @@ given event did to him (startled him, frightened him, left him with no way out).
 - **Polyvagal section** (lessons marked polyvagal_view): what polyvagal theory says about this topic, then which
   biology is established underneath it, stated as facts. No debate: no „критиците твърдят … Поргес отговаря …“,
   no counting of experts, no back-and-forth.
+- **Sensation lessons (Part IV)** start from the sensation itself, explain how it is physically produced and felt,
+  then list every cause (what the body registered) with its chain, function and time scale, then a short section on
+  how the accompanying signs help tell the causes apart. When a sensation can also signal illness, add one sentence
+  on when it warrants a doctor — no diagnosis, no treatment advice.
 - **Observation sections** only when the observation is safe, simple and actually shows the mechanism
   (e.g. feeling the pulse change with breathing). No breath-holding, neck pressure or anything that provokes symptoms.
 - **Figures:** a separate SVG file next to the lesson (`part-NN/fig-NNN-name.svg`, white background, fixed dark

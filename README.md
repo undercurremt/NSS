@@ -1,23 +1,38 @@
-# The Nervous System — One Concept at a Time
+# Нервната система — по едно понятие наведнъж
 
-## Foundations of Autonomic Regulation · Lessons 001–005
+Курс в 90 урока за биологията зад телесните реакции: какво точно прави тялото, когато сърцето се разтупти, ръцете изстинат, гърлото се стегне или изведнъж дойде умора, и защо го прави. Курсът е за човек без медицинско или психологическо образование, който иска да разбира тялото си в дълбочина.
 
-**Master Curriculum Control v2.0 · Revision 4 — Content Audit (2026-11-23)**
+## Как е построен
 
-Five sequential Bulgarian-language Markdown lessons with canonical English lesson titles and verified syllabus order.
+**От усещането към физическата причина.** Всяка телесна реакция започва от нещо, което тялото регистрира: заплаха, студ, спад на налягането, нужда от кислород, сигнал от друг човек. Уроците тръгват от усещането и проследяват веригата назад: кой сигнал, къде отива, какво се променя и колко бързо. Едно и също усещане може да има няколко различни причини. Конкретните житейски ситуации се появяват само като пример, никога като „причината“.
 
-| ID | File | Topic |
-|---|---|---|
-| 01.01 | [001](001-01.01-what-is-autonomic-regulation.md) | What Is Autonomic Regulation? |
-| 01.02 | [002](002-01.02-autonomic-and-somatic-nervous-systems.md) | Autonomic and Somatic Nervous Systems |
-| 01.03 | [003](003-01.03-visceral-afferent-and-efferent-signaling.md) | Visceral Afferent and Efferent Signaling |
-| 01.04 | [004](004-01.04-the-sympathetic-nervous-system.md) | The Sympathetic Nervous System |
-| 01.05 | [005](005-01.05-the-parasympathetic-nervous-system.md) | The Parasympathetic Nervous System |
+**Поливагалната теория като рамка за наблюдение.** Състоянията на нервната система, описани от Стивън Поргес и Деб Дана, дават удобен език за наблюдение: невроцепция, вентрално вагусово състояние, симпатикова мобилизация, дорзално вагусово състояние, смесените състояния като играта и тихата близост. Част III е изцяло през тази рамка. В другите части урокът има отделен раздел „Поливагалната гледна точка“ само където е уместно. В него първо е описано какво казва теорията, а след това какво е установено биологично.
 
-### Quality disclosure
+**Други автори.** Идеите на Яак Панксеп, Питър Левин, Бесел ван дер Колк и Гордън Нюфелд са вплетени в уроците по съответните теми и проверени спрямо биологията.
 
-This is a **substantive revision**, not a cache-busting rename: each lesson contains a new causal walkthrough. Lesson 005 additionally presents published opposing positions on the debated sacral classification. See [CHANGELOG](CHANGELOG.md) and [QUALITY_REVIEW](QUALITY_REVIEW.md) for specific corrections, the evidence map and outstanding limitations. **Scientific release assessment: CONDITIONAL, not unconditional PASS.** DOI/PMID are supplied close to claims; verified metadata does not imply full-text audit of every sentence.
+## Как да се чете
 
-### Repository instructions
+Уроците са подредени така, че всеки стъпва на предишните. В началото на всеки урок има **предпоставки** (кои уроци е добре да са прочетени преди него) и **водещ въпрос**. Урокът завършва с „Какво да не бъркаме“, въпроси за самопроверка, кратко обобщение и източници с връзки към оригиналните изследвания. Колко сигурно е всяко твърдение, е казано направо в текста.
 
-Copy this folder's files into the appropriate GitHub directory. Existing repository files were not downloaded or compared in this run; review `git diff` before committing. For file integrity, use `SHA256SUMS.txt` against the extracted files. `README.md` is explicit Revision 4; a ZIP with `revision 2` or `преколатерални` is not this package.
+Бутоните под всеки урок водят към предишния и следващия.
+
+## Съдържание
+
+| Част | Тема | Уроци | Започни от |
+|---|---|---|---|
+| I | Основи: как тялото се регулира само | 001–008 | [001 What Is Autonomic Regulation?](part-01/lesson_001_what_is_autonomic_regulation.md) |
+| II | Сърце и дишане | 009–013 | [009 Autonomic Control of Heart Rate](part-02/lesson_009_autonomic_control_of_heart_rate.md) |
+| III | Състоянията на нервната система | 014–023 | [014 Neuroception](part-03/lesson_014_neuroception.md) |
+| IV | Телесните усещания | 024–046 | [024 The Heart Beats Faster and Harder](part-04/lesson_024_heart_faster_and_harder.md) |
+| V | Мозъкът и усещането за тялото | 047–055 | [047 Brainstem and Hypothalamus](part-05/lesson_047_brainstem_and_hypothalamus.md) |
+| VI | Стрес и капацитет | 056–059 | [056 The Stress Response](part-06/lesson_056_the_stress_response.md) |
+| VII | Емоции и мотивация | 060–064 | [060 Core Affect](part-07/lesson_060_core_affect.md) |
+| VIII | Учене и промяна | 065–070 | [065 Habituation and Sensitization](part-08/lesson_065_habituation_and_sensitization.md) |
+| IX | Развитие през живота | 071–080 | [071 Before and at Birth](part-09/lesson_071_before_and_at_birth.md) |
+| X | Социална регулация | 081–090 | [081 Social Signals and the Body](part-10/lesson_081_social_signals_and_the_body.md) |
+
+**Част IV** е сърцето на курса: 23 урока, всеки за едно телесно усещане, от ускорения пулс и въздишката до буцата в гърлото и внезапната умора. Частите преди нея дават нужната основа, а частите след нея обясняват мозъка, стреса, емоциите, ученето, развитието и връзката с другите хора.
+
+## Важно
+
+Курсът обяснява биологията. Той не е медицинско ръководство и не дава съвети за лечение. При неясни или тревожни телесни симптоми човек трябва да се обърне към лекар.

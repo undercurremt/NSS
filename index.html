@@ -54,8 +54,8 @@
       search: {
         maxAge: 86400000,
         paths: 'auto',
-        placeholder: 'Search the course...',
-        noData: 'No results found.',
+        placeholder: 'Търсене в курса...',
+        noData: 'Няма резултати.',
         depth: 3,
       },
       themeColor: '#0066cc',
@@ -73,8 +73,8 @@
               return p ? '<a class="book-nav-link ' + cls + '" href="#/' + norm(p.file) + '"><small>' + dir +
                 '</small><span>' + p.label + '</span></a>' : '<span></span>'
             }
-            next(html + '<nav class="book-nav">' + link(pages[i - 1], 'prev', '← Previous') +
-              link(pages[i + 1], 'next', 'Next →') + '</nav>')
+            next(html + '<nav class="book-nav">' + link(pages[i - 1], 'prev', '← Предишен') +
+              link(pages[i + 1], 'next', 'Следващ →') + '</nav>')
           })
         },
       ],

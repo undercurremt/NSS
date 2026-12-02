@@ -1,8 +1,0 @@
-055a4d2c6a7b6d21b025da5f8cd50d5a03ee1851563000353e2a2d18da4284db  001-01.01-what-is-autonomic-regulation.md
-734406dbc713e1df3e97085d94b8e4f404f4037ac67b3167ea11c7120d5592cf  002-01.02-autonomic-and-somatic-nervous-systems.md
-07d4593a40917c7da5bf346929bffce2f3459e5bece0b211c086858bc2b54e23  003-01.03-visceral-afferent-and-efferent-signaling.md
-fcb1ab13c2ae19697bf952419c877a70f24490b9266c7c2b067c81b6f2a1e985  004-01.04-the-sympathetic-nervous-system.md
-57f6ad058ef31775d05d5f66e7ec655a3d57a8fa91f4af400e13b42ce524e449  005-01.05-the-parasympathetic-nervous-system.md
-566df56176bf9bad6fe9363a3e8ba3ddddaaad1c72ade3ea9f39a67fec2e5de6  CHANGELOG.md
-a4c8a6fd7105e948704d1c9b53eac62403259698e17d17387ee544b5d28dc55b  QUALITY_REVIEW.md
-3b1de094b4c269ff8e08a855f66d4387aa0713fcccf0452960a98bbc77ed4b03  README.md

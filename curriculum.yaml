@@ -1,7 +1,7 @@
-# Course curriculum — Nervous System Master Curriculum v3.0 (restructured from v2.0: 108 -> 95 lessons).
+# Course curriculum — Nervous System Master Curriculum v3.0 (restructured from v2.0: 108 -> 90 lessons).
 # Single source of truth for part/lesson titles, core concepts, guiding questions, prerequisites and related lessons.
 # `v2` lists the v2.0 lesson numbers each lesson was built from (empty = new lesson).
-# `polyvagal_view: true` = the lesson has a short section on what polyvagal theory says about this topic (Part III is polyvagal-centred throughout).
+# `polyvagal_view: true` = the lesson has a short section on what polyvagal theory says about this topic (Part III is polyvagal-centred throughout; Part IV starts from bodily sensations).
 # `lenses` = authors/models whose ideas the lesson examines through the biology.
 
 course: The Nervous System — One Concept at a Time
@@ -16,24 +16,27 @@ parts:
   - id: '001'
     title: What Is Autonomic Regulation?
     concept: Автономна регулация
-    question: Какво прави автономната нервна система и защо тялото не може без нея?
+    question: Какво прави автономната нервна система, с какво се различава от управлението на мускулите и защо тялото не може без нея?
     prerequisites: []
     related: []
     polyvagal_view: false
     v2:
     - '001'
+    - '002'
   - id: '002'
-    title: Homeostasis and Feedback
-    concept: Хомеостаза и обратна връзка
-    question: Как тялото открива отклонение и го коригира?
+    title: Homeostasis, Feedback and Reflexes
+    concept: Хомеостаза, обратна връзка и автономни рефлекси
+    question: Как тялото открива отклонение и го коригира автоматично?
     prerequisites:
     - '001'
     related:
-    - '016'
+    - '042'
     polyvagal_view: false
     v2:
     - '027'
     - '028'
+    - '010'
+    - '011'
   - id: '003'
     title: Anticipation and Allostasis
     concept: Предвиждаща регулация и алостаза
@@ -41,236 +44,140 @@ parts:
     prerequisites:
     - '002'
     related:
-    - '057'
-    - '047'
+    - '058'
+    - '054'
     polyvagal_view: false
     v2:
     - '029'
     - '030'
   - id: '004'
-    title: Autonomic and Somatic Nervous Systems
-    concept: Автономна и соматична двигателна система
-    question: По какво се различава управлението на органите от управлението на мускулите?
-    prerequisites:
-    - '001'
-    related: []
-    polyvagal_view: false
-    v2:
-    - '002'
-  - id: '005'
     title: Signals from the Organs and Back
-    concept: Висцерални аференти и еференти
+    concept: Аферентни и еферентни сигнали
     question: Как сигналите пътуват от органите към мозъка и обратно?
     prerequisites:
-    - '004'
+    - '001'
     related:
-    - '043'
-    - '044'
-    polyvagal_view: false
-    v2:
-    - '003'
-  - id: '006'
-    title: The Sympathetic Nervous System
-    concept: Симпатикова нервна система
-    question: Как е устроен симпатиковият дял и защо не е просто „бий се или бягай“?
-    prerequisites:
-    - '005'
-    related:
-    - '024'
     - '052'
     polyvagal_view: false
     v2:
+    - '003'
+    - '047'
+  - id: '005'
+    title: The Sympathetic Nervous System
+    concept: Симпатикова нервна система
+    question: Как е устроен симпатиковият дял, какво прави в органите и защо не е просто „бий се или бягай“?
+    prerequisites:
     - '004'
-  - id: '007'
+    related:
+    - '016'
+    - '056'
+    polyvagal_view: false
+    v2:
+    - '004'
+    - '008'
+  - id: '006'
     title: The Parasympathetic Nervous System
     concept: Парасимпатикова нервна система
     question: Как е устроен парасимпатиковият дял и защо не е просто „почивка и храносмилане“?
     prerequisites:
+    - '004'
     - '005'
-    - '006'
     related:
-    - '008'
+    - '007'
     polyvagal_view: false
     v2:
     - '005'
-  - id: '008'
+  - id: '007'
     title: The Vagus Nerve
     concept: Блуждаещ нерв
     question: Какво пренася вагусът и защо повечето му влакна са сетивни?
     prerequisites:
-    - '007'
-    related:
-    - '009'
-    - '022'
-    - '033'
-    - '043'
-    polyvagal_view: true
-    v2:
     - '006'
-  - id: '009'
-    title: The Two Vagal Motor Nuclei
-    concept: Nucleus ambiguus и дорзално моторно ядро
-    question: Откъде тръгват вагусовите команди към сърцето и червата и с какво се различават двата източника?
-    prerequisites:
-    - '008'
-    related:
-    - '015'
-    - '023'
-    - '025'
-    polyvagal_view: true
-    v2: []
-  - id: '010'
-    title: The Enteric Nervous System
-    concept: Ентерална нервна система
-    question: Как червата управляват голяма част от работата си сами?
-    prerequisites:
-    - '005'
-    related:
-    - '034'
-    - '042'
-    polyvagal_view: false
-    v2:
-    - '007'
-  - id: '011'
-    title: Autonomic Neurotransmission
-    concept: Медиатори и рецептори
-    question: Как един и същ нервен сигнал отпуска един орган и свива друг?
-    prerequisites:
-    - '006'
-    - '007'
-    related:
-    - '052'
-    polyvagal_view: false
-    v2:
-    - '008'
-  - id: '012'
-    title: 'Not One Switch: Organ-Specific Pathways'
-    concept: Функционално специфични автономни пътища
-    question: Защо автономната система работи като много отделни канали, а не като един ключ?
-    prerequisites:
-    - '011'
     related:
     - '014'
-    - '033'
-    polyvagal_view: false
-    v2:
-    - '009'
-  - id: '013'
-    title: 'Autonomic Reflexes: From Local Circuits to the Brainstem'
-    concept: Автономни рефлекси
-    question: Как сигнал от орган се превръща в автоматичен отговор и на какви нива става това?
-    prerequisites:
-    - '005'
-    - '010'
-    related:
-    - '016'
-    - '036'
-    polyvagal_view: false
-    v2:
-    - '010'
-    - '011'
-  - id: '014'
-    title: How the Two Branches Work Together
-    concept: Взаимодействие между симпатикус и парасимпатикус
-    question: Защо двата дяла не са везна, при която единият се качва, когато другият слиза?
-    prerequisites:
-    - '012'
-    - '013'
-    related:
+    - '052'
     - '015'
-    - '029'
-    - '030'
+    - '017'
     polyvagal_view: true
     v2:
+    - '006'
+  - id: '008'
+    title: 'Not One Switch: How the Two Branches Work Together'
+    concept: Функционално специфични пътища и взаимодействие на двата дяла
+    question: Защо автономната система не е един ключ и защо двата дяла не са везна, при която единият се качва, когато другият слиза?
+    prerequisites:
+    - '005'
+    - '006'
+    related:
+    - '020'
+    - '021'
+    polyvagal_view: true
+    v2:
+    - '009'
     - '012'
 - number: 2
   roman: II
   title: Heart and Breath
   lessons:
-  - id: '015'
+  - id: '009'
     title: Autonomic Control of Heart Rate
     concept: Автономен контрол на сърдечната честота
     question: Как вагусът и симпатикусът ускоряват и забавят сърцето?
     prerequisites:
-    - '014'
-    - '009'
+    - '008'
+    - '007'
     related:
-    - '019'
-    - '026'
+    - '024'
+    - '025'
     polyvagal_view: true
     v2:
     - '013'
-  - id: '016'
-    title: Blood Pressure and Standing Up
-    concept: Барорефлекс и ортостатична адаптация
-    question: Как тялото задържа кръвното налягане от секунда на секунда и защо не падаме, когато се изправим?
-    prerequisites:
-    - '015'
-    - '002'
-    - '013'
-    related:
-    - '027'
-    polyvagal_view: false
-    v2:
-    - '014'
-    - '015'
-    - '016'
-  - id: '017'
+  - id: '010'
     title: How Breathing Runs Itself
     concept: Дихателен ритъм и хеморецептори
-    question: Как мозъчният ствол поддържа дишането и как CO₂ и кислородът го настройват?
+    question: Как мозъчният ствол поддържа дишането и как въглеродният диоксид и кислородът го настройват?
     prerequisites:
-    - '013'
+    - '002'
     related:
-    - '021'
+    - '026'
+    - '028'
     polyvagal_view: false
     v2:
     - '017'
     - '018'
-  - id: '018'
+  - id: '011'
     title: 'Heart and Breath: Respiratory Sinus Arrhythmia'
     concept: Сърдечно-дихателно свързване
     question: Защо сърцето бие по-бързо при вдишване и по-бавно при издишване?
     prerequisites:
-    - '015'
-    - '017'
+    - '009'
+    - '010'
     related:
-    - '019'
-    - '023'
+    - '012'
+    - '015'
     polyvagal_view: true
     v2:
     - '019'
-  - id: '019'
-    title: Heart Rate Variability
-    concept: Вариабилност на сърдечния ритъм
-    question: Какво отразява вариабилността на пулса и защо е по-трудна за тълкуване, отколкото изглежда?
+  - id: '012'
+    title: Heart Rate Variability and “Vagal Tone”
+    concept: Вариабилност на сърдечния ритъм и измерване на вагусовата активност
+    question: Какво отразява вариабилността на пулса, може ли да се измери „вагусовият тонус“ и какво точно показват уредите и приложенията?
     prerequisites:
-    - '018'
+    - '011'
     related:
-    - '020'
-    polyvagal_view: false
-    v2: []
-  - id: '020'
-    title: What “Vagal Tone” Can and Cannot Mean
-    concept: Измерване на вагусовата активност
-    question: Може ли да се измери „вагусовият тонус“ и какво точно показват уредите и приложенията?
-    prerequisites:
-    - '019'
-    related:
-    - '023'
-    - '033'
+    - '015'
     polyvagal_view: true
     v2: []
-  - id: '021'
+  - id: '013'
     title: 'Breathing on Purpose: Slow Breathing and Vagal Practices'
     concept: Волево дишане и популярни „вагусови“ практики
     question: Какво се променя в тялото при съзнателно бавно дишане и кои ефекти на студената вода, тананикането и подобни практики са доказани?
     prerequisites:
-    - '017'
-    - '020'
+    - '010'
+    - '012'
     related:
-    - '031'
-    - '065'
+    - '022'
+    - '064'
     polyvagal_view: true
     v2:
     - '034'
@@ -278,829 +185,885 @@ parts:
   roman: III
   title: States of the Nervous System
   lessons:
-  - id: '022'
+  - id: '014'
     title: 'Neuroception: Detecting Safety and Danger Without Awareness'
     concept: Невроцепция
-    question: Как тялото „разбира“, че е в безопасност или в опасност, преди да сме го осъзнали, и какво стои биологично зад това?
+    question: Как тялото регистрира безопасност или опасност, преди да сме го осъзнали, и какво стои биологично зад това?
     prerequisites:
-    - '008'
-    - '005'
+    - '007'
+    - '004'
     related:
-    - '054'
-    - '086'
-    - '072'
+    - '018'
+    - '081'
+    - '068'
     polyvagal_view: false
     v2: []
-  - id: '023'
+  - id: '015'
     title: 'The Ventral Vagal State: Safety and Social Engagement'
     concept: Вентрално вагусово състояние
-    question: Как изглежда и как се усеща състоянието на безопасност и свързаност и кои биологични механизми го поддържат?
+    question: Какво става в тялото, когато то регистрира безопасност, и кои биологични механизми поддържат това състояние?
     prerequisites:
-    - '022'
-    - '018'
+    - '014'
+    - '011'
     related:
-    - '087'
-    - '091'
+    - '082'
+    - '086'
     polyvagal_view: false
     v2: []
-  - id: '024'
+  - id: '016'
     title: 'Sympathetic Mobilization: Fight and Flight'
     concept: Симпатикова мобилизация
-    question: Какво се случва в тялото, когато се подготвя за действие — бягство или съпротива?
+    question: Какво става в тялото, когато то регистрира заплаха и се подготвя за действие — бягство или съпротива?
     prerequisites:
-    - '022'
-    - '006'
+    - '014'
+    - '005'
     related:
-    - '052'
-    - '054'
+    - '056'
+    - '018'
     polyvagal_view: false
     v2:
     - '062'
-  - id: '025'
+  - id: '017'
     title: 'The Dorsal Vagal State: Immobilization and Shutdown'
     concept: Дорзално вагусово състояние
-    question: Какво описва „дорзалното“ състояние и кои различни биологични реакции се крият зад обездвижването и „изключването“?
+    question: Какво описва „дорзалното“ състояние и кои различни биологични реакции стоят зад обездвижването и „изключването“?
     prerequisites:
-    - '024'
-    - '009'
-    related:
-    - '026'
-    - '027'
-    - '028'
-    polyvagal_view: false
-    v2: []
-  - id: '026'
-    title: 'Freezing: Ready but Still'
-    concept: Замръзване и забавяне на пулса при страх
-    question: Защо при замръзване тялото е неподвижно, но напълно готово за действие, и защо пулсът може да се забави?
-    prerequisites:
-    - '025'
-    - '015'
-    related:
-    - '054'
-    polyvagal_view: false
-    v2:
-    - '063'
-  - id: '027'
-    title: Tonic Immobility and Fainting
-    concept: Тонична неподвижност и вазовагален припадък
-    question: Какво се случва при обездвижване в безизходна ситуация и при припадък от страх или вид на кръв?
-    prerequisites:
-    - '026'
     - '016'
     related:
-    - '028'
+    - '044'
+    - '042'
+    - '045'
+    polyvagal_view: false
+    v2: []
+  - id: '018'
+    title: The Defense Cascade
+    concept: Организация на защитните реакции
+    question: Как разстоянието до опасността и възможността за бягство определят коя защитна реакция ще се включи — ориентиране, замръзване, бягство,
+      обездвижване?
+    prerequisites:
+    - '016'
+    - '017'
+    related:
+    - '044'
+    - '027'
     polyvagal_view: false
     v2:
-    - '064'
-  - id: '028'
+    - '060'
+    - '065'
+    - '061'
+  - id: '019'
     title: Shutdown, Collapse and Dissociation
     concept: Изключване и дисоциация
-    question: Какво е известно за биологията на състоянията на откъсване, безсилие и „изключване“ при непоносим стрес?
+    question: Какво е известно за биологията на състоянията на откъсване, безсилие и „изключване“?
     prerequisites:
-    - '027'
+    - '018'
     related:
-    - '073'
-    - '074'
+    - '069'
+    - '070'
+    - '045'
     polyvagal_view: false
     lenses:
     - Levine (Somatic Experiencing)
     v2: []
-  - id: '029'
+  - id: '020'
     title: 'Blended States: Play'
     concept: 'Смесени състояния: игра'
     question: Как играта съчетава мобилизация и безопасност и какво показват изследванията на мозъчната система за игра?
     prerequisites:
-    - '023'
-    - '024'
-    - '014'
+    - '015'
+    - '016'
+    - '008'
     related:
-    - '094'
-    - '064'
+    - '089'
+    - '063'
     polyvagal_view: false
     lenses:
     - Panksepp
     - Neufeld
     v2: []
-  - id: '030'
+  - id: '021'
     title: 'Blended States: Stillness and Intimacy'
     concept: 'Смесени състояния: покой и близост'
-    question: Как е възможно неподвижност без страх — при близост, кърмене, дълбока почивка — и кои механизми стоят зад нея?
+    question: Как е възможна неподвижност без страх — при близост, кърмене, дълбока почивка — и кои механизми стоят зад нея?
     prerequisites:
-    - '023'
-    - '025'
-    - '014'
+    - '015'
+    - '017'
+    - '008'
     related:
-    - '088'
-    - '089'
+    - '083'
+    - '084'
     polyvagal_view: false
     v2: []
-  - id: '031'
+  - id: '022'
     title: Moving Between States
-    concept: Преходи между състоянията
+    concept: Преходи между състоянията и възстановяване
     question: Как тялото преминава от едно състояние в друго, защо връщането към покой отнема време и какво го подпомага?
     prerequisites:
-    - '029'
-    - '030'
-    - '028'
-    related:
-    - '058'
+    - '020'
     - '021'
-    - '091'
+    - '019'
+    related:
+    - '029'
+    - '028'
+    - '086'
     polyvagal_view: false
     lenses:
     - Levine (Somatic Experiencing)
-    v2: []
-  - id: '032'
+    v2:
+    - '068'
+  - id: '023'
     title: 'Deb Dana’s Map: The Ladder, Glimmers and Triggers'
     concept: Практическият модел на Деб Дана
     question: Как стълбицата на състоянията, „glimmers“ и „triggers“ се отнасят към биологията, която разгледахме?
     prerequisites:
-    - '031'
+    - '022'
     related:
-    - '091'
-    - '060'
-    polyvagal_view: false
-    v2: []
-  - id: '033'
-    title: 'Polyvagal Theory: The Scientific Debate'
-    concept: Научният спор около поливагалната теория
-    question: Кои твърдения на поливагалната теория — за еволюцията, анатомията и дихателната синусова аритмия — са оспорени, какво отговаря Поргес
-      и какво остава в сила?
-    prerequisites:
-    - '032'
-    - '020'
-    related:
-    - '054'
-    - '047'
+    - '086'
+    - '059'
     polyvagal_view: false
     v2: []
 - number: 4
   roman: IV
-  title: Organs and Brain Centers
+  title: Bodily Sensations
   lessons:
-  - id: '034'
-    title: How States Show in the Organs
-    concept: Храносмилане, температура, кожа, зеница, пикочен мехур
-    question: Как автономните състояния се проявяват в стомаха и червата, в кожата и температурата, в зениците и пикочния мехур?
+  - id: '024'
+    title: The Heart Beats Faster and Harder
+    concept: Ускорен и по-силен пулс
+    question: Какво може да е регистрирало тялото, когато сърцето бие по-бързо и по-силно — заплаха, усилие, рязко изправяне, горещина, треска
+      — и каква е веригата при всяко от тях?
     prerequisites:
-    - '012'
-    - '010'
-    - '024'
+    - '009'
+    - '016'
     related:
-    - '062'
+    - '025'
+    - '056'
+    polyvagal_view: true
+    v2: []
+  - id: '025'
+    title: The Heart Slows Down
+    concept: Забавяне на пулса
+    question: Какво може да е регистрирало тялото, когато сърцето се забавя — отминала заплаха, издишване, студена вода по лицето, лягане — и
+      каква е веригата при всяко от тях?
+    prerequisites:
+    - '009'
+    - '011'
+    related:
+    - '022'
+    - '044'
+    polyvagal_view: true
+    v2: []
+  - id: '026'
+    title: Breathing Speeds Up
+    concept: Учестено дишане и задъхване
+    question: Какво може да е регистрирало тялото, когато дишането се учестява и става плитко или задъхано — заплаха, усилие, задушно помещение,
+      треска, болка?
+    prerequisites:
+    - '010'
+    - '016'
+    related:
+    - '043'
+    - '042'
+    polyvagal_view: false
+    v2: []
+  - id: '027'
+    title: The Breath Stops for a Moment
+    concept: Задържане на дъха
+    question: Какво може да е регистрирало тялото, когато дъхът спира за момент — внезапен силен стимул, насочено внимание, студена вода по лицето?
+    prerequisites:
+    - '010'
+    - '018'
+    related:
+    - '044'
+    polyvagal_view: false
+    v2: []
+  - id: '028'
+    title: Sighing
+    concept: Въздишка
+    question: Какво може да е регистрирало тялото, когато въздъхва — свити въздушни мехурчета в белите дробове, отминала заплаха, липса на въздух
+      — и коя верига в мозъчния ствол стои зад въздишката?
+    prerequisites:
+    - '010'
+    related:
+    - '022'
+    polyvagal_view: false
+    v2: []
+  - id: '029'
+    title: Yawning
+    concept: Прозявка
+    question: Кога и защо се прозяваме — при събуждане, заспиване, смяна на будността — какво става в тялото при прозявката и какво още не се
+      знае?
+    prerequisites:
+    - '010'
+    - '022'
+    related:
+    - '028'
+    polyvagal_view: false
+    v2: []
+  - id: '030'
+    title: Hands Turn Cold and Pale
+    concept: Изстиване и побледняване на ръцете
+    question: Какво може да е регистрирало тялото, когато ръцете изстиват и побледняват — заплаха, студ, начало на треска, спад на кръвното налягане?
+    prerequisites:
+    - '005'
+    - '016'
+    related:
+    - '031'
+    - '033'
+    polyvagal_view: false
+    v2: []
+  - id: '031'
+    title: Skin Warms and Reddens
+    concept: Затопляне и зачервяване на кожата
+    question: Какво може да е регистрирало тялото, когато кожата се затопля и зачервява — горещина, усилие, отминала заплаха, алкохол?
+    prerequisites:
+    - '030'
+    related:
+    - '022'
+    polyvagal_view: false
+    v2:
+    - '021'
+  - id: '032'
+    title: Sweating
+    concept: Изпотяване
+    question: Какво може да е регистрирало тялото, когато се изпотява — горещина и усилие, заплаха, гадене и спад на налягането, люта храна —
+      и защо потта избива на различни места?
+    prerequisites:
+    - '005'
+    related:
+    - '037'
+    polyvagal_view: false
+    v2:
+    - '022'
+  - id: '033'
+    title: Goosebumps
+    concept: Настръхване
+    question: Какво може да е регистрирало тялото, когато кожата настръхва — студ или заплаха — и какво става в кожата?
+    prerequisites:
+    - '005'
+    related:
+    - '034'
+    polyvagal_view: false
+    v2:
+    - '023'
+  - id: '034'
+    title: Trembling and Shivering
+    concept: Треперене
+    question: Какво може да е регистрирало тялото, когато трепери — студ, начало на треска, адреналин след заплаха, мускулна умора, ниска кръвна
+      захар?
+    prerequisites:
+    - '033'
+    - '016'
+    related:
+    - '022'
+    - '056'
+    polyvagal_view: false
+    v2: []
+  - id: '035'
+    title: Muscles Tighten
+    concept: Стягане на мускулите
+    question: Какво може да е регистрирало тялото, когато мускулите се стягат — внезапен звук или докосване, продължаваща заплаха, студ, болка?
+    prerequisites:
+    - '016'
+    related:
+    - '018'
+    - '055'
+    polyvagal_view: false
+    v2: []
+  - id: '036'
+    title: Tightness in the Stomach
+    concept: Стягане в стомаха
+    question: Какво може да е регистрирало тялото, когато стомахът се стяга — заплаха, глад, преяждане — и какво се знае и какво не се знае за
+      това усещане?
+    prerequisites:
+    - '007'
+    - '016'
+    related:
+    - '037'
+    - '051'
     polyvagal_view: false
     v2:
     - '020'
-    - '021'
-    - '022'
-    - '023'
-    - '024'
-    - '025'
-  - id: '035'
-    title: Sleep, Daily Rhythms and Exercise
-    concept: Сън, денонощни ритми и физическо усилие
-    question: Как се променя автономната регулация през денонощието, в съня и при физическо усилие?
+    - '044'
+    - '045'
+  - id: '037'
+    title: Nausea
+    concept: Гадене
+    question: Какво може да е регистрирало тялото, когато ни се гади — токсини, движение, спад на налягането, силна болка, заплаха?
     prerequisites:
-    - '015'
-    - '017'
+    - '036'
     related:
-    - '058'
+    - '042'
+    - '032'
+    polyvagal_view: false
+    v2: []
+  - id: '038'
+    title: The Urge to Go to the Toilet
+    concept: Позив за тоалетна
+    question: Какво може да е регистрирало тялото, когато внезапно се появява позив за тоалетна — заплаха, хранене, инфекция — и как се управляват
+      червата и пикочният мехур?
+    prerequisites:
+    - '036'
+    related:
+    - '051'
     polyvagal_view: false
     v2:
-    - '031'
-    - '032'
-    - '033'
-  - id: '036'
-    title: 'The Brainstem: Where Body Signals Meet Autonomic Output'
-    concept: Мозъчен ствол и NTS
-    question: Как мозъчният ствол събира сигналите от органите и изпраща автоматичните отговори?
+    - '025'
+  - id: '039'
+    title: Dry Mouth
+    concept: Сухота в устата
+    question: Какво може да е регистрирало тялото, когато устата пресъхва — заплаха, обезводняване, дишане през устата?
     prerequisites:
-    - '013'
-    - '008'
+    - '005'
+    - '006'
     related:
+    - '040'
+    polyvagal_view: false
+    v2: []
+  - id: '040'
+    title: A Lump in the Throat
+    concept: Буца в гърлото
+    question: Какво се случва в гърлото, когато го усещаме стегнато или с буца, и какво още не е изяснено?
+    prerequisites:
+    - '039'
+    - '007'
+    related:
+    - '041'
+    - '082'
+    polyvagal_view: false
+    v2: []
+  - id: '041'
+    title: Tears
+    concept: Сълзи
+    question: Какво може да е регистрирало тялото, когато очите сълзят — дразнене, прозявка, смях, силна емоция — и какво се знае за плача?
+    prerequisites:
+    - '006'
+    related:
+    - '040'
+    - '029'
+    polyvagal_view: false
+    v2: []
+  - id: '042'
+    title: Dizziness and Blacking Out
+    concept: Замайване и причерняване
+    question: Какво може да е регистрирало тялото, когато ни се вие свят или притъмнява — рязко изправяне, рязко забавяне на пулса и разширяване
+      на съдовете, учестено дишане, ниска кръвна захар, обезводняване?
+    prerequisites:
     - '009'
+    - '002'
+    related:
+    - '044'
+    - '017'
+    polyvagal_view: true
+    v2:
+    - '014'
+    - '015'
     - '016'
+  - id: '043'
+    title: Tingling and Numbness
+    concept: Изтръпване и мравучкане
+    question: Какво може да е регистрирало тялото, когато пръстите или кожата около устата изтръпват — учестено дишане, притиснат нерв, студ?
+    prerequisites:
+    - '026'
+    related:
+    - '042'
+    polyvagal_view: false
+    v2: []
+  - id: '044'
+    title: Unable to Move
+    concept: Неподвижност
+    question: Какво става в тялото, когато не можем да помръднем — при заплаха, при която движението е по-рисковано (замръзване), и при заплаха
+      без изход (тонична неподвижност)?
+    prerequisites:
+    - '018'
+    - '025'
+    related:
+    - '019'
+    - '017'
+    polyvagal_view: true
+    v2:
+    - '063'
+    - '064'
+  - id: '045'
+    title: Heaviness and Sudden Fatigue
+    concept: Тежест и внезапна умора
+    question: Какво може да е регистрирало тялото, когато го обземат тежест и умора — отминала силна мобилизация, възпаление или инфекция, ниска
+      кръвна захар, недоспиване?
+    prerequisites:
+    - '044'
+    related:
+    - '019'
+    - '059'
+    polyvagal_view: true
+    v2:
+    - '043'
+  - id: '046'
+    title: Wide Pupils
+    concept: Разширяване на зениците
+    question: Какво може да е регистрирало тялото, когато зениците се разширяват — тъмнина, заплаха или силна възбуда, умствено усилие?
+    prerequisites:
+    - '005'
+    - '006'
+    related:
+    - '018'
+    polyvagal_view: false
+    v2:
+    - '024'
+- number: 5
+  roman: V
+  title: The Brain and the Sense of the Body
+  lessons:
+  - id: '047'
+    title: 'Brainstem and Hypothalamus: The Automatic Centers'
+    concept: Мозъчен ствол и хипоталамус
+    question: Как мозъчният ствол и хипоталамусът събират сигналите от тялото и изпращат автоматичните нервни и хормонални отговори?
+    prerequisites:
+    - '002'
+    - '007'
+    related:
+    - '056'
     polyvagal_view: true
     v2:
     - '035'
     - '036'
-  - id: '037'
-    title: The Hypothalamus
-    concept: Хипоталамус и невроендокринна регулация
-    question: Как хипоталамусът свързва нервна, хормонална и поведенческа регулация?
-    prerequisites:
-    - '036'
-    related:
-    - '053'
-    polyvagal_view: false
-    v2:
     - '037'
     - '042'
-  - id: '038'
-    title: The Brain’s Regulatory Network and the Insula
+  - id: '048'
+    title: 'The Insula: The Brain’s Map of the Body'
     concept: Централна автономна мрежа и инсула
-    question: Как мозъчните области работят заедно при регулацията и къде мозъкът изгражда картина на вътрешното състояние на тялото?
+    question: Как мозъчните области работят заедно и къде мозъкът изгражда картина на вътрешното състояние на тялото?
     prerequisites:
-    - '037'
+    - '047'
     related:
-    - '043'
-    - '045'
+    - '052'
     polyvagal_view: false
     v2:
     - '038'
     - '039'
     - '048'
-  - id: '039'
+  - id: '049'
     title: The Amygdala
     concept: Амигдала и автономни реакции
     question: Как амигдалата задейства телесни реакции към значимо и опасно?
     prerequisites:
-    - '038'
+    - '048'
     related:
-    - '022'
-    - '054'
-    - '070'
+    - '014'
+    - '066'
     polyvagal_view: true
     v2:
     - '040'
-  - id: '040'
+  - id: '050'
     title: The Prefrontal Cortex
     concept: Префронтална модулация
-    question: Как целите и контекстът влияят на автоматичните телесни реакции?
+    question: Как целите и контекстът влияят на автоматичните телесни реакции и какво става с този контрол при силен стрес?
     prerequisites:
+    - '049'
+    related:
+    - '059'
+    - '064'
+    polyvagal_view: false
+    v2:
+    - '041'
+  - id: '051'
+    title: The Gut’s Own Nervous System and the Gut–Brain Axis
+    concept: Ентерална нервна система и ос черва–мозък
+    question: Как червата управляват голяма част от работата си сами, по какви пътища влияят на мозъка и колко от популярните твърдения за микробиома
+      са доказани?
+    prerequisites:
+    - '007'
+    - '036'
+    related:
     - '038'
-    - '039'
-    related:
-    - '065'
-    - '033'
     polyvagal_view: false
     v2:
-    - '041'
-  - id: '041'
-    title: Nerves and the Immune System
-    concept: Невроимунна комуникация
-    question: Как нервната и имунната система си влияят и какво е доказано за „противовъзпалителния вагусов рефлекс“?
-    prerequisites:
-    - '008'
-    - '037'
-    related:
-    - '057'
-    - '042'
-    polyvagal_view: false
-    v2:
-    - '043'
-  - id: '042'
-    title: The Gut–Brain Axis and the Microbiome
-    concept: Ос черва–мозък и микробиом
-    question: По какви пътища червата и микробите в тях влияят на мозъка и колко от популярните твърдения са доказани?
-    prerequisites:
-    - '041'
-    - '034'
-    related:
-    - '008'
-    polyvagal_view: false
-    v2: []
-- number: 5
-  roman: V
-  title: 'Interoception: Sensing the Body'
-  lessons:
-  - id: '043'
+    - '007'
+  - id: '052'
     title: What Is Interoception?
     concept: Интероцепция
-    question: Какво е интероцепцията и как се различава от самата автономна регулация?
+    question: Какво е интероцепцията и как сигналите от органите се превръщат в усещания?
     prerequisites:
-    - '038'
+    - '048'
     related:
-    - '022'
+    - '014'
     polyvagal_view: false
     v2:
     - '046'
-  - id: '044'
-    title: How Organs Turn Changes into Signals
-    concept: Висцерална сетивна трансдукция
-    question: Как разтягане, химия и температура в органите се превръщат в нервни сигнали?
+    - '055'
+  - id: '053'
+    title: 'Noticing the Body: Attention and Accuracy'
+    concept: Внимание към тялото и измерения на интероцепцията
+    question: Кои телесни сигнали стигат до съзнанието, какво се променя, когато насочим вниманието си към тялото, и защо това колко точно усещаме
+      тялото и колко точно мислим, че го усещаме, са различни неща?
     prerequisites:
-    - '043'
-    related:
-    - '008'
-    polyvagal_view: false
-    v2:
-    - '047'
-  - id: '045'
-    title: 'Noticing the Body: Sensation and Attention'
-    concept: Съзнателни телесни усещания и внимание
-    question: Кои телесни сигнали стигат до съзнанието и какво се променя, когато насочим вниманието си към тялото?
-    prerequisites:
-    - '044'
-    related:
-    - '046'
+    - '052'
+    related: []
     polyvagal_view: false
     v2:
     - '049'
     - '050'
-  - id: '046'
-    title: Accuracy, Beliefs and Confidence
-    concept: Измерения на интероцепцията
-    question: Защо това, колко точно усещаме тялото, и това, колко точно мислим, че го усещаме, са различни неща?
-    prerequisites:
-    - '045'
-    related: []
-    polyvagal_view: false
-    v2:
     - '051'
     - '052'
-  - id: '047'
-    title: The Predicting Brain and Bodily Experience
-    concept: Предиктивна обработка и интероцепция
-    question: Как очакванията на мозъка оформят това, което усещаме в тялото?
+  - id: '054'
+    title: 'The Predicting Brain: Sensation and Meaning'
+    concept: Предиктивна обработка и тълкуване на усещанията
+    question: Как очакванията на мозъка оформят това, което усещаме в тялото, и защо едно и също ускорено сърцебиене може да се преживее като
+      вълнение или като страх?
     prerequisites:
-    - '046'
+    - '053'
     - '003'
     related:
-    - '048'
-    - '033'
+    - '061'
     polyvagal_view: false
     v2:
     - '053'
     - '086'
-  - id: '048'
-    title: Sensation and Interpretation
-    concept: Телесно усещане и значение
-    question: Защо едно и също сърцебиене може да се преживее като вълнение или като страх?
-    prerequisites:
-    - '047'
-    related:
-    - '063'
-    polyvagal_view: false
-    v2:
     - '054'
-  - id: '049'
-    title: 'From Sensing to Acting: Thirst, Hunger and Other Needs'
-    concept: Интероцепция и регулаторно поведение
-    question: Как сигналите от тялото ни карат да действаме — да пием, да ядем, да се затоплим, да си починем?
-    prerequisites:
-    - '048'
-    - '037'
-    related:
-    - '034'
-    polyvagal_view: false
-    v2:
-    - '055'
-    - '044'
-    - '045'
-  - id: '050'
+  - id: '055'
     title: Nociception and Pain
     concept: Ноцицепция и болка
     question: Защо сигналът за увреждане и преживяването на болка не са едно и също?
     prerequisites:
-    - '049'
+    - '054'
     related:
-    - '068'
-    - '095'
+    - '065'
+    - '090'
     polyvagal_view: false
     v2:
     - '056'
 - number: 6
   roman: VI
-  title: Stress and Threat
+  title: Stress and Capacity
   lessons:
-  - id: '051'
-    title: The Stress Response
-    concept: Физиологична стресова реакция
-    question: Какво е стресовата реакция и защо не се свежда до адреналин?
+  - id: '056'
+    title: 'The Stress Response: Nerves and Adrenaline'
+    concept: Физиологична стресова реакция и симпатоадренална ос
+    question: Какво е стресовата реакция, как тялото се мобилизира за секунди и откъде взима енергията за това?
     prerequisites:
-    - '024'
-    - '037'
+    - '016'
+    - '047'
     related:
-    - '057'
+    - '024'
+    - '034'
     polyvagal_view: false
     v2:
     - '057'
-  - id: '052'
-    title: 'The Fast Axis: Sympathetic Nerves and Adrenaline'
-    concept: Симпатоадренална активация
-    question: Как тялото се мобилизира за секунди и откъде взима енергията за това?
-    prerequisites:
-    - '051'
-    - '011'
-    related:
-    - '024'
-    polyvagal_view: false
-    v2:
     - '058'
     - '026'
-  - id: '053'
-    title: 'The Slow Axis: Cortisol and the HPA Axis'
+  - id: '057'
+    title: 'The Slow Axis: Cortisol'
     concept: Хипоталамо-хипофизо-надбъбречна ос
-    question: Как кортизолът подготвя тялото за продължително натоварване и как реакцията се изключва?
+    question: Как кортизолът подготвя тялото за продължително натоварване, защо действа с минути закъснение и как реакцията се изключва?
     prerequisites:
-    - '051'
-    related:
     - '056'
-    - '092'
+    related:
+    - '058'
+    - '087'
     polyvagal_view: false
     v2:
     - '059'
-  - id: '054'
-    title: The Defense Cascade
-    concept: Организация на защитните реакции
-    question: Как разстоянието до опасността и възможностите за действие определят защитния отговор?
+  - id: '058'
+    title: 'When Stress Does Not End: Allostatic Load'
+    concept: Продължителен стрес и алостатично натоварване
+    question: Какво се променя, когато стресът не свършва, и как продължителното натоварване оставя следи в тялото?
     prerequisites:
-    - '039'
-    - '052'
-    - '027'
-    related:
-    - '033'
-    polyvagal_view: true
-    v2:
-    - '060'
-    - '065'
-  - id: '055'
-    title: Orienting and Vigilance
-    concept: Ориентиране и бдителност
-    question: Какво става в тялото в първия миг, когато нещо привлече вниманието ни?
-    prerequisites:
-    - '054'
-    related:
-    - '060'
-    polyvagal_view: false
-    v2:
-    - '061'
-  - id: '056'
-    title: Acute and Prolonged Stress
-    concept: Краткотраен и продължителен стрес
-    question: Какво се променя, когато стресът не свършва?
-    prerequisites:
-    - '053'
-    related:
     - '057'
+    - '003'
+    related:
+    - '059'
     polyvagal_view: false
     v2:
     - '066'
-  - id: '057'
-    title: Allostatic Load
-    concept: Алостатично натоварване
-    question: Как продължителното натоварване оставя следи в тялото и колко надеждно може да се измери това?
-    prerequisites:
-    - '056'
-    - '003'
-    related: []
-    polyvagal_view: false
-    v2:
     - '067'
-  - id: '058'
-    title: Recovery After Stress
-    concept: Физиологично възстановяване
-    question: Как тялото се връща към покой след стрес и защо това е активен процес?
+  - id: '059'
+    title: 'Capacity Under Load: Why We Cope One Day and Snap the Next'
+    concept: Регулаторен капацитет, будност и натоварване
+    question: Защо понякога имаме ресурс да се справим, а при натрупан стрес, умора или недоспиване избухваме мигновено — какво се случва в мозъка
+      и тялото и има ли биологична основа за „прозореца на толерантност“?
     prerequisites:
-    - '057'
+    - '058'
+    - '050'
     related:
-    - '031'
-    - '092'
+    - '022'
+    - '078'
+    - '023'
     polyvagal_view: false
+    lenses:
+    - Deb Dana
+    - Siegel (window of tolerance)
     v2:
-    - '068'
+    - '031'
+    - '032'
+    - '033'
 - number: 7
   roman: VII
   title: Emotion and Motivation
   lessons:
-  - id: '059'
+  - id: '060'
     title: 'Core Affect: Valence and Arousal'
     concept: Афект, валентност и възбуда
-    question: Кои са двете основни измерения на всяко чувство — приятно/неприятно и спокойно/възбудено?
+    question: Кои са двете основни измерения на всяко чувство — приятно/неприятно и спокойно/възбудено — и какво стои зад тях в тялото?
     prerequisites:
-    - '043'
+    - '052'
     related:
-    - '060'
+    - '059'
     polyvagal_view: false
     v2:
     - '069'
     - '070'
     - '071'
-  - id: '060'
-    title: Arousal Systems and the “Window of Tolerance”
-    concept: Мозъчни системи за будност и възбуда
-    question: Кои мозъчни системи регулират нивото на възбуда и има ли биологична основа за „прозореца на толерантност“?
-    prerequisites:
-    - '059'
-    - '055'
-    related:
-    - '032'
-    polyvagal_view: false
-    v2: []
   - id: '061'
     title: What Is an Emotion? Competing Theories
     concept: Теории за емоцията
     question: Какво е емоцията според основните научни теории — Панксеп, Барет, ЛеДу, Дамасио — и в какво се разминават те?
     prerequisites:
-    - '059'
-    - '047'
+    - '060'
+    - '054'
     related:
     - '062'
     polyvagal_view: false
     v2:
     - '072'
   - id: '062'
-    title: Do Emotions Have Bodily Signatures?
-    concept: Автономни модели при емоциите
-    question: Има ли всяка емоция собствен телесен профил?
+    title: Emotions and the Body
+    concept: Телесни профили на емоциите и телесна обратна връзка
+    question: Има ли всяка емоция собствен телесен профил и как сигналите от тялото участват в това какво чувстваме?
     prerequisites:
     - '061'
-    - '034'
-    related:
-    - '033'
+    related: []
     polyvagal_view: true
     v2:
     - '073'
-  - id: '063'
-    title: How the Body Shapes Feelings
-    concept: Телесна обратна връзка и емоционално преживяване
-    question: Как сигналите от тялото участват в това какво чувстваме?
-    prerequisites:
-    - '062'
-    - '048'
-    related: []
-    polyvagal_view: false
-    v2:
     - '074'
-  - id: '064'
-    title: Approach, Avoidance and Reward
-    concept: Мотивация, желание и удоволствие
-    question: Как мозъкът ни насочва към възможности и далеч от заплахи и защо да искаш нещо и да ти харесва са различни процеси?
+  - id: '063'
+    title: Approach, Avoidance, Reward and Habit
+    concept: Мотивация, награда и навици
+    question: Как мозъкът ни насочва към възможности и далеч от заплахи, защо да искаш нещо и да ти харесва са различни процеси и как повтореното
+      поведение става автоматично?
     prerequisites:
     - '061'
     related:
-    - '075'
-    - '029'
+    - '020'
     polyvagal_view: false
     v2:
     - '075'
     - '076'
-  - id: '065'
+    - '085'
+    - '087'
+    - '088'
+  - id: '064'
     title: Emotion Regulation
     concept: Регулация на емоциите
     question: По какви пътища — телесни и мисловни — може да се промени една емоционална реакция?
     prerequisites:
-    - '063'
-    - '040'
+    - '062'
+    - '050'
     related:
-    - '021'
-    - '092'
+    - '013'
+    - '087'
     polyvagal_view: false
     v2:
     - '077'
-  - id: '066'
-    title: 'Capacity Under Load: Why We Cope One Day and Snap the Next'
-    concept: Регулаторен капацитет и натоварване
-    question: Защо понякога имаме ресурс да се справим, а при натрупан стрес, умора или недоспиване избухваме мигновено — какво се случва в мозъка
-      и тялото?
-    prerequisites:
-    - '065'
-    - '060'
-    - '056'
-    - '035'
-    related:
-    - '031'
-    - '057'
-    - '083'
-    polyvagal_view: false
-    lenses:
-    - Deb Dana
-    - Siegel (window of tolerance)
-    v2: []
 - number: 8
   roman: VIII
   title: Learning and Change
   lessons:
-  - id: '067'
-    title: Experience Changes the Nervous System
-    concept: Зависима от опита пластичност
-    question: Как преживяванията променят нервните вериги?
+  - id: '065'
+    title: Habituation and Sensitization
+    concept: Пластичност, привикване и сенсибилизация
+    question: Как опитът променя нервната система и защо повторението понякога намалява, а понякога засилва реакцията?
     prerequisites:
-    - '038'
+    - '047'
     related:
-    - '081'
+    - '055'
+    - '076'
     polyvagal_view: false
     v2:
     - '078'
-  - id: '068'
-    title: Habituation and Sensitization
-    concept: Привикване и сенсибилизация
-    question: Защо повторението понякога намалява, а понякога засилва реакцията?
-    prerequisites:
-    - '067'
-    related:
-    - '050'
-    polyvagal_view: false
-    v2:
     - '079'
     - '080'
-  - id: '069'
-    title: Associative Learning
-    concept: Асоциативно учене
-    question: Как тялото научава кои събития вървят заедно?
-    prerequisites:
-    - '068'
-    related: []
-    polyvagal_view: false
-    v2:
-    - '081'
-  - id: '070'
+  - id: '066'
     title: Learning Fear
-    concept: Учене на страх
-    question: Как неутрален сигнал започва да задейства защитни реакции?
+    concept: Асоциативно учене и учене на страх
+    question: Как тялото научава кои събития вървят заедно и как неутрален сигнал започва да задейства защитни реакции?
     prerequisites:
-    - '069'
-    - '039'
+    - '065'
+    - '049'
     related:
-    - '071'
-    - '022'
+    - '014'
     polyvagal_view: true
     v2:
+    - '081'
     - '082'
-  - id: '071'
+  - id: '067'
     title: Generalization
     concept: Генерализация на научени реакции
     question: Защо научена реакция се появява и в ситуации, които само приличат на първоначалната?
     prerequisites:
-    - '070'
+    - '066'
     related:
-    - '032'
+    - '023'
     polyvagal_view: false
     v2:
     - '083'
-  - id: '072'
+  - id: '068'
     title: Extinction and Learning Safety
-    concept: Угасване, инхибиторно учене и сигнали за безопасност
+    concept: Угасване и сигнали за безопасност
     question: Как тялото научава, че нещо вече е безопасно, и защо старият страх може да се върне?
     prerequisites:
-    - '071'
+    - '067'
     related:
-    - '022'
-    - '092'
+    - '014'
+    - '087'
     polyvagal_view: true
     v2:
     - '084'
-  - id: '073'
+  - id: '069'
     title: 'When Effort Fails: Futility and Adaptation'
     concept: Научена безпомощност (преразгледана) и адаптация
     question: Какво става в мозъка и тялото, когато усилията не променят нищо, и как се научава, че имаме контрол?
     prerequisites:
-    - '072'
-    - '040'
+    - '068'
+    - '050'
     related:
-    - '028'
+    - '019'
     polyvagal_view: false
     lenses:
     - Neufeld
     v2: []
-  - id: '074'
+  - id: '070'
     title: 'Traumatic Stress: What Changes in the Body'
     concept: Биология на травматичния стрес
     question: Какво се променя в мозъка и тялото след травматично преживяване, защо при едни хора остава, а при други отшумява, и какво от „Тялото
       помни“ е подкрепено от данните?
     prerequisites:
-    - '073'
-    - '071'
-    - '028'
+    - '069'
+    - '067'
+    - '019'
     related:
-    - '082'
+    - '077'
     polyvagal_view: false
     lenses:
     - van der Kolk
     - Levine (Somatic Experiencing)
     v2: []
-  - id: '075'
-    title: Learning from Reward and Building Habits
-    concept: Учене чрез награда, навици и гъвкавост
-    question: Как резултатите от действията ни оформят поведението, как то става автоматично и как мозъкът превключва, когато старият отговор
-      вече не върши работа?
-    prerequisites:
-    - '069'
-    - '064'
-    - '040'
-    related: []
-    polyvagal_view: false
-    v2:
-    - '085'
-    - '087'
-    - '088'
 - number: 9
   roman: IX
   title: Development Across the Lifespan
   lessons:
-  - id: '076'
+  - id: '071'
     title: Before and at Birth
     concept: Пренатално развитие и адаптация при раждане
     question: Как се изграждат автономните пътища преди раждането и какво трябва да превключи в първите минути след него?
     prerequisites:
-    - '007'
     - '006'
+    - '005'
     related: []
     polyvagal_view: false
     v2:
     - '089'
     - '090'
     - '091'
-  - id: '077'
+  - id: '072'
     title: The Infant’s Regulation
     concept: Автономна регулация при кърмачето
     question: Как регулира тялото си бебето и защо зависи толкова от възрастния?
     prerequisites:
-    - '076'
+    - '071'
     related:
-    - '091'
+    - '086'
     polyvagal_view: true
     v2:
     - '092'
-  - id: '078'
+  - id: '073'
     title: Maturation of Heart and Breath Control
     concept: Съзряване на сърдечно-дихателната регулация
     question: Как се развиват контролът на сърцето и дишането и дихателната синусова аритмия след раждането?
     prerequisites:
-    - '077'
-    - '018'
+    - '072'
+    - '011'
     related:
-    - '023'
+    - '015'
     polyvagal_view: true
     v2:
     - '093'
-  - id: '079'
+  - id: '074'
     title: Early Reflexes and Sensory-Motor Development
     concept: Ранни рефлекси и сензомоторно развитие
-    question: Какво показват ранните рефлекси и как движението участва в развитието на регулацията?
+    question: Какво показват ранните рефлекси, как движението участва в развитието на регулацията и какво от популярните твърдения за „задържани
+      рефлекси“ е доказано?
     prerequisites:
-    - '077'
+    - '072'
     related: []
     polyvagal_view: false
     v2:
     - '094'
     - '095'
-  - id: '080'
+  - id: '075'
     title: Temperament
     concept: Темперамент и физиологична реактивност
     question: Защо децата се раждат с различна реактивност и колко устойчиви са тези разлики?
     prerequisites:
-    - '077'
-    related: []
+    - '072'
+    related:
+    - '078'
     polyvagal_view: false
     v2:
     - '096'
-  - id: '081'
+  - id: '076'
     title: Sensitive Periods
     concept: Чувствителни периоди
     question: Има ли периоди, в които опитът оставя по-дълбоки следи, и какво означава това?
     prerequisites:
-    - '067'
-    - '080'
+    - '065'
+    - '075'
     related: []
     polyvagal_view: false
     v2:
     - '097'
-  - id: '082'
+  - id: '077'
     title: 'Epigenetics: How Experience Marks the Body'
     concept: Епигенетика
     question: Как опитът променя активността на гените и какво от твърдението, че „травмата се унаследява“, е доказано?
     prerequisites:
-    - '081'
+    - '076'
     related:
-    - '074'
-    - '090'
+    - '070'
+    - '085'
     polyvagal_view: false
     v2: []
-  - id: '083'
+  - id: '078'
     title: 'Why People Differ: Sensitivity and Differential Susceptibility'
     concept: Индивидуални различия и диференцирана чувствителност
     question: Защо едни хора реагират по-силно от други, защо същата чувствителност е уязвимост при лоши условия и предимство при добри, и колко
       от това е вродено?
     prerequisites:
-    - '080'
-    - '082'
+    - '075'
+    - '077'
     related:
-    - '085'
-    - '074'
+    - '080'
+    - '070'
+    - '059'
     polyvagal_view: false
     v2: []
-  - id: '084'
+  - id: '079'
     title: Development of Self-Regulation
     concept: Развитие на саморегулацията
     question: Как детето преминава от регулация чрез другите към саморегулация?
     prerequisites:
-    - '081'
-    - '077'
+    - '076'
+    - '072'
     related:
-    - '091'
+    - '086'
     polyvagal_view: false
     v2:
     - '098'
-  - id: '085'
+  - id: '080'
     title: Adolescence, Adulthood and Aging
     concept: Автономна регулация през живота
     question: Как се променя автономната регулация в юношеството, зрелостта и старостта?
     prerequisites:
-    - '084'
-    - '019'
+    - '079'
+    - '012'
     related: []
     polyvagal_view: false
     v2: []
@@ -1108,119 +1071,119 @@ parts:
   roman: X
   title: Social Regulation
   lessons:
-  - id: '086'
+  - id: '081'
     title: Social Signals and the Body
     concept: Социални сигнали и физиологични реакции
     question: Как присъствието и поведението на другите променят телесното ни състояние?
     prerequisites:
-    - '022'
-    - '023'
-    related:
-    - '033'
+    - '014'
+    - '015'
+    related: []
     polyvagal_view: true
     v2:
     - '099'
-  - id: '087'
+  - id: '082'
     title: Voice, Face and Gaze
     concept: Глас, лице и поглед
     question: Как интонацията, изражението и погледът носят сигнали за безопасност или заплаха?
     prerequisites:
-    - '086'
+    - '081'
     related:
-    - '023'
+    - '015'
+    - '040'
     polyvagal_view: true
     v2:
     - '100'
     - '101'
-  - id: '088'
+  - id: '083'
     title: Affective Touch and Oxytocin
     concept: Афективно докосване и окситоцин
     question: Какво прави бавното докосване в тялото и какво наистина знаем за окситоцина?
     prerequisites:
-    - '086'
+    - '081'
     related:
-    - '030'
-    - '091'
+    - '021'
+    - '086'
     polyvagal_view: false
     v2: []
-  - id: '089'
+  - id: '084'
     title: Attachment
     concept: Привързаност и търсене на близост
     question: Какво е привързаността биологично и защо търсим близост при стрес?
     prerequisites:
-    - '086'
-    - '077'
+    - '081'
+    - '072'
     related:
-    - '030'
+    - '021'
     polyvagal_view: false
     lenses:
     - Neufeld
     v2:
     - '102'
-  - id: '090'
+  - id: '085'
     title: Caregiver Responsiveness
     concept: Отзивчивост на грижещия се
-    question: Как отговорите на възрастния оформят регулацията на детето?
+    question: Какво точно в отговорите на възрастния оформя регулацията на детето?
     prerequisites:
-    - '089'
+    - '084'
     related: []
     polyvagal_view: false
     v2:
     - '103'
-  - id: '091'
+  - id: '086'
     title: Co-Regulation
     concept: Ко-регулация
     question: Как тялото на възрастния буквално регулира тялото на бебето и как този механизъм продължава и при възрастните?
     prerequisites:
-    - '090'
+    - '085'
     related:
-    - '092'
-    - '032'
+    - '087'
+    - '023'
     polyvagal_view: true
     v2:
     - '104'
-  - id: '092'
+  - id: '087'
     title: Social Buffering of Stress
     concept: Социално буфериране на стреса
     question: Защо присъствието на близък човек намалява стресовата реакция?
     prerequisites:
-    - '091'
-    - '053'
+    - '086'
+    - '057'
     related:
-    - '058'
+    - '022'
     polyvagal_view: true
     v2:
     - '105'
-  - id: '093'
+  - id: '088'
     title: Mismatch and Repair
     concept: Разминаване и възстановяване на контакта
     question: Защо разминаванията в общуването са нормални и какво се случва в тялото при възстановяването?
     prerequisites:
-    - '091'
+    - '086'
     related: []
     polyvagal_view: false
     v2:
     - '106'
-  - id: '094'
+  - id: '089'
     title: Interpersonal Synchrony
     concept: Междуличностна синхронност
     question: Синхронизират ли се телата на хората при взаимодействие и какво означава това?
     prerequisites:
-    - '092'
+    - '087'
     related:
-    - '029'
+    - '020'
     polyvagal_view: false
     v2:
     - '107'
-  - id: '095'
+  - id: '090'
     title: Social Threat and Exclusion
     concept: Социална заплаха и изключване
     question: Как тялото реагира на отхвърляне и оценка от другите?
     prerequisites:
-    - '086'
-    - '051'
+    - '081'
+    - '056'
     related:
-    - '050'
+    - '055'
     polyvagal_view: false
     v2:
     - '108'

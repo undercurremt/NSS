@@ -73,8 +73,9 @@ given event did to him (startled him, frightened him, left him with no way out).
 - **Certainty in words, once.** No per-sentence evidence tags. Where it matters, say it plainly:
   „това е добре установено“, „това е вероятно, но не е доказано при хора“, „това е спорно“.
   General caveats live on the homepage, not in every lesson.
-- **Polyvagal section** (◆ lessons): one paragraph on what polyvagal theory says about this topic, one or two on
-  what the evidence shows, one sentence on what holds and what does not. Fair to both sides; full treatment in Part X.
+- **Polyvagal section** (lessons marked polyvagal_view): what polyvagal theory says about this topic, then which
+  biology is established underneath it, stated as facts. No debate: no „критиците твърдят … Поргес отговаря …“,
+  no counting of experts, no back-and-forth.
 - **Observation sections** only when the observation is safe, simple and actually shows the mechanism
   (e.g. feeling the pulse change with breathing). No breath-holding, neck pressure or anything that provokes symptoms.
 - **Figures:** a separate SVG file next to the lesson (`part-NN/fig-NNN-name.svg`, white background, fixed dark

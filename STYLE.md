@@ -85,4 +85,4 @@ given event did to him (startled him, frightened him, left him with no way out).
 - **Cross-references** use v3.0 numbers from `curriculum.yaml`; the header lines mirror its prerequisites/related.
 - **Sources:** standard textbooks, recent reviews and key primary studies; full bibliographic data with DOI.
   Cite in the text as [1], at most once per paragraph, for claims a reader might want to check. Every DOI is verified.
-- Headings in Bulgarian. Length roughly 1,300–2,200 words.
+- Headings in Bulgarian. Length follows the content, roughly 900–2,200 words; never padded to reach a length.

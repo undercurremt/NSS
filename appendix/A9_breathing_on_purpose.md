@@ -1,7 +1,7 @@
 # Приложение A9 — Breathing on Purpose: Slow Breathing and Vagal Practices
 
 **Основна концепция:** Волево дишане и популярни „вагусови“ практики  
-**Свързани уроци:** Lessons 014, 061
+**Свързани уроци:** Lessons 014, 060
 
 ---
 

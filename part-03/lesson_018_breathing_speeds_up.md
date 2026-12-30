@@ -2,7 +2,7 @@
 
 **Основна концепция:** Учестено дишане и задъхване  
 **Предпоставки:** Lessons 005 — Breathing and the Heart, 008 — Sympathetic Mobilization: Fight and Flight  
-**Свързани уроци:** Lessons 034, 035, 068
+**Свързани уроци:** Lessons 034, 035, 067
 
 ---
 

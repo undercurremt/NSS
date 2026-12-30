@@ -3,16 +3,15 @@
 import glob, json, re, sys, yaml
 
 BG = {
-    'I': 'Основи: как тялото се регулира само',
-    'II': 'Сърце и дишане',
-    'III': 'Състоянията на нервната система',
-    'IV': 'Телесните усещания',
-    'V': 'Мозъкът и усещането за тялото',
-    'VI': 'Стрес и капацитет',
-    'VII': 'Емоции и мотивация',
-    'VIII': 'Учене и промяна',
-    'IX': 'Развитие през живота',
-    'X': 'Социална регулация',
+    'I': 'Как реагира тялото',
+    'II': 'Състоянията на нервната система',
+    'III': 'Телесните усещания',
+    'IV': 'Мозъкът и усещането за тялото',
+    'V': 'Стрес и капацитет',
+    'VI': 'Емоции и мотивация',
+    'VII': 'Учене и промяна',
+    'VIII': 'Развитие през живота',
+    'IX': 'Социална регулация',
 }
 
 cur = yaml.safe_load(open('curriculum.yaml'))
@@ -34,6 +33,16 @@ for part in cur['parts']:
         label = f'{lid} {title}'
         sidebar.append(f'  * [{label}](/{path})')
         pages.append({'file': path, 'label': label})
+
+sidebar.append('* **Приложение — за справка**')
+for les in cur.get('appendix', []):
+    lid = les['id']
+    found = glob.glob(f'appendix/{lid}_*.md')
+    if len(found) != 1:
+        missing.append(lid)
+        continue
+    title = re.sub(r'^#\s*Приложение\s+A\d+\s*[—-]\s*', '', open(found[0]).readline().strip())
+    sidebar.append(f'  * [{lid} {title}](/{found[0]})')
 
 if missing:
     sys.exit(f'missing lesson files: {missing}')

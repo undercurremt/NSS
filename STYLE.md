@@ -1,9 +1,17 @@
-# Lesson style guide (Curriculum v3.0)
+# Lesson style guide (Curriculum v4.0)
 
 The reader is curious and wants depth, but is not a doctor, physiologist or therapist.
 Every lesson answers one question: **what actually happens in the body, and why**. Biology, not analysis.
 
-Reference lesson: `part-01/lesson_007_the_vagus_nerve.md`.
+Reference lessons: `part-01/lesson_001` to `lesson_005`. They set the tone. Where an older rule below differs from the next section, the next section wins.
+
+## Language rules (v4)
+
+- **No metaphors and no aphorisms.** No reaction that „waits“, knowledge that „changes fast“, signals that „travel a road“.
+- **Every sentence says who or what, does what, and what follows.** Write „раменете му се повдигат, преди да е разбрал какъв е звукът“, not „първо се е променило тялото“.
+- **Name the body part and the change.** Not „нещо се променя“ or „тялото реагира“ when the pulse, the hands or the breathing can be named.
+- **Keep a biological detail only if it explains something that can be felt or noticed.** Everything else goes to `appendix/`.
+- **A lesson may open with one person in one concrete situation** and explain the biology through it. The situation is an example, not the cause of the sensation in general.
 
 ## Skeleton
 

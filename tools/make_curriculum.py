@@ -1,3 +1,5 @@
+# OUTDATED since v4.0: this script generates the v3 curriculum and would overwrite curriculum.yaml. Edit curriculum.yaml directly.
+raise SystemExit('outdated: edit curriculum.yaml directly')
 # Builds curriculum.yaml (v3) and a readable review page from the data below.
 # Lessons are referenced by key; numbers are assigned in order.
 import yaml, sys, collections, re as _re

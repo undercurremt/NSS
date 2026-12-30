@@ -2,7 +2,7 @@
 
 **Основна концепция:** Предиктивна обработка и тълкуване на усещанията  
 **Предпоставки:** Lessons 045 — Noticing the Body: Attention and Accuracy, 002 — The Body Prepares in Advance  
-**Свързани уроци:** Lesson 056
+**Свързани уроци:** Lesson 058
 
 ---
 

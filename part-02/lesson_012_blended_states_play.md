@@ -2,7 +2,7 @@
 
 **Основна концепция:** Смесени състояния: игра  
 **Предпоставки:** Lessons 007 — The Ventral Vagal State: Safety and Social Engagement, 008 — Sympathetic Mobilization: Fight and Flight, 004 — Mobilization and Recovery  
-**Свързани уроци:** Lessons 058, 084
+**Свързани уроци:** Lessons 060, 087
 
 ---
 

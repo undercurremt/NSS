@@ -1,6 +1,6 @@
 # Нервната система — по едно понятие наведнъж
 
-Курс в 85 урока за биологията зад телесните реакции: какво точно прави тялото, когато сърцето се разтупти, ръцете изстинат, гърлото се стегне или изведнъж дойде умора, и защо го прави. Курсът е за човек без медицинско или психологическо образование, който иска да разбира тялото си в дълбочина.
+Курс в 89 урока за биологията зад телесните реакции: какво точно прави тялото, когато сърцето се разтупти, ръцете изстинат, гърлото се стегне или изведнъж дойде умора, и защо го прави. Курсът е за човек без медицинско или психологическо образование, който иска да разбира тялото си в дълбочина.
 
 ## Как е построен
 
@@ -24,11 +24,11 @@
 | II | Състоянията на нервната система | 006–015 | [006 Neuroception](part-02/lesson_006_neuroception.md) |
 | III | Телесните усещания | 016–038 | [016 The Heart Beats Faster and Harder](part-03/lesson_016_heart_faster_and_harder.md) |
 | IV | Мозъкът и усещането за тялото | 039–047 | [039 Brainstem and Hypothalamus](part-04/lesson_039_brainstem_and_hypothalamus.md) |
-| V | Стрес и капацитет | 048–054 | [048 The Stress Response](part-05/lesson_048_the_stress_response.md) |
-| VI | Емоции и мотивация | 055–059 | [055 Core Affect](part-06/lesson_055_core_affect.md) |
-| VII | Учене и промяна | 060–065 | [060 Habituation and Sensitization](part-07/lesson_060_habituation_and_sensitization.md) |
-| VIII | Развитие през живота | 066–075 | [066 Before and at Birth](part-08/lesson_066_before_and_at_birth.md) |
-| IX | Социална регулация | 076–085 | [076 Social Signals and the Body](part-09/lesson_076_social_signals_and_the_body.md) |
+| V | Стрес и капацитет | 048–056 | [048 The Stress Response](part-05/lesson_048_the_stress_response.md) |
+| VI | Емоции и мотивация | 057–061 | [057 Core Affect](part-06/lesson_057_core_affect.md) |
+| VII | Учене и промяна | 062–068 | [062 Habituation and Sensitization](part-07/lesson_062_habituation_and_sensitization.md) |
+| VIII | Развитие през живота | 069–078 | [069 Before and at Birth](part-08/lesson_069_before_and_at_birth.md) |
+| IX | Социална регулация | 079–089 | [079 Social Signals and the Body](part-09/lesson_079_social_signals_and_the_body.md) |
 
 Първата част е кратка и не изисква предварителни знания. **Част II** описва състоянията на нервната система. **Част III** има 23 урока, всеки за едно телесно усещане, от ускорения пулс и въздишката до буцата в гърлото и внезапната умора. Следващите части обясняват мозъка, стреса, емоциите, ученето, развитието и връзката с другите хора.
 

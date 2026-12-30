@@ -2,7 +2,7 @@
 
 **Основна концепция:** Ноцицепция и болка  
 **Предпоставки:** Lesson 046 — The Predicting Brain: Sensation and Meaning  
-**Свързани уроци:** Lessons 060, 085
+**Свързани уроци:** Lessons 062, 088
 
 ---
 

@@ -1,4 +1,4 @@
-# Course curriculum — Nervous System Master Curriculum v4.0 (restructured from v3.0: 90 -> 82 lessons + appendix).
+# Course curriculum — Nervous System Master Curriculum v4.0 (restructured from v3.0: 90 -> 85 lessons + appendix).
 # Single source of truth for part/lesson titles, core concepts, guiding questions, prerequisites and related lessons.
 # `v3` lists the v3.0 lesson numbers each lesson was built from. `appendix` holds the detailed biology that is not needed to follow the course.
 
@@ -75,8 +75,8 @@ parts:
     - '003'
     related:
     - '010'
-    - '073'
-    - '060'
+    - '076'
+    - '063'
     polyvagal_view: false
     v3:
     - '014'
@@ -90,8 +90,8 @@ parts:
     - '006'
     - '005'
     related:
-    - '074'
-    - '078'
+    - '077'
+    - '081'
     polyvagal_view: false
     v3:
     - '015'
@@ -142,8 +142,8 @@ parts:
     prerequisites:
     - '010'
     related:
-    - '061'
-    - '062'
+    - '064'
+    - '065'
     - '037'
     polyvagal_view: false
     lenses:
@@ -159,8 +159,8 @@ parts:
     - '008'
     - '004'
     related:
-    - '081'
-    - '055'
+    - '084'
+    - '058'
     polyvagal_view: false
     lenses:
     - Panksepp
@@ -176,8 +176,8 @@ parts:
     - '009'
     - '004'
     related:
-    - '075'
-    - '076'
+    - '078'
+    - '079'
     polyvagal_view: false
     v3:
     - '021'
@@ -192,7 +192,7 @@ parts:
     related:
     - '021'
     - '020'
-    - '078'
+    - '081'
     polyvagal_view: false
     lenses:
     - Levine (Somatic Experiencing)
@@ -205,7 +205,7 @@ parts:
     prerequisites:
     - '014'
     related:
-    - '078'
+    - '081'
     - '051'
     polyvagal_view: false
     v3:
@@ -423,7 +423,7 @@ parts:
     - '031'
     related:
     - '033'
-    - '074'
+    - '077'
     polyvagal_view: false
     v3:
     - '040'
@@ -543,7 +543,7 @@ parts:
     - '040'
     related:
     - '006'
-    - '058'
+    - '061'
     polyvagal_view: true
     v3:
     - '049'
@@ -555,7 +555,7 @@ parts:
     - '041'
     related:
     - '051'
-    - '056'
+    - '059'
     polyvagal_view: false
     v3:
     - '050'
@@ -601,7 +601,7 @@ parts:
     - '045'
     - '002'
     related:
-    - '053'
+    - '056'
     polyvagal_view: false
     v3:
     - '054'
@@ -612,8 +612,8 @@ parts:
     prerequisites:
     - '046'
     related:
-    - '057'
-    - '082'
+    - '060'
+    - '085'
     polyvagal_view: false
     v3:
     - '055'
@@ -642,7 +642,7 @@ parts:
     - '048'
     related:
     - '050'
-    - '079'
+    - '082'
     polyvagal_view: false
     v3:
     - '057'
@@ -668,7 +668,7 @@ parts:
     - '042'
     related:
     - '014'
-    - '070'
+    - '073'
     - '015'
     polyvagal_view: false
     lenses:
@@ -676,11 +676,49 @@ parts:
     - Siegel (window of tolerance)
     v3:
     - '059'
+  - id: '052'
+    title: 'When Thinking Is Hard: Brain Fog'
+    concept: Трудно мислене (brain fog)
+    question: Защо понякога мислим бавно, забравяме думи и препрочитаме едно и също изречение, и какво общо има това с тялото?
+    prerequisites:
+    - '051'
+    related:
+    - '004'
+    - '037'
+    - '042'
+    - '050'
+    polyvagal_view: false
+    v3: []
+  - id: '053'
+    title: 'When Everything Looks Bad: Negativity and State'
+    concept: Негативизъм и телесно състояние
+    question: Защо в някои дни виждаме само това, което не е наред, и как да разберем дали причината е в събитията или в състоянието ни?
+    prerequisites:
+    - '003'
+    related:
+    - '004'
+    - '051'
+    - '052'
+    - '054'
+    polyvagal_view: false
+    v3: []
+  - id: '054'
+    title: 'Complaining: When It Helps and When It Keeps the Tension Going'
+    concept: Оплакване, споделяне и многократно връщане към проблема
+    question: Защо се оплакваме, защо понякога ни олеква и защо друг път след това сме по-ядосани, отколкото преди?
+    prerequisites:
+    - '053'
+    related:
+    - '004'
+    - '014'
+    - '051'
+    polyvagal_view: false
+    v3: []
 - number: 6
   roman: VI
   title: Emotion and Motivation
   lessons:
-  - id: '052'
+  - id: '055'
     title: 'Core Affect: Valence and Arousal'
     concept: Афект, валентност и възбуда
     question: Кои са двете основни измерения на всяко чувство — приятно/неприятно и спокойно/възбудено — и какво стои зад тях в тялото?
@@ -691,50 +729,50 @@ parts:
     polyvagal_view: false
     v3:
     - '060'
-  - id: '053'
+  - id: '056'
     title: What Is an Emotion? Competing Theories
     concept: Теории за емоцията
     question: Какво е емоцията според основните научни теории — Панксеп, Барет, ЛеДу, Дамасио — и в какво се разминават те?
     prerequisites:
-    - '052'
+    - '055'
     - '046'
     related:
-    - '054'
+    - '057'
     polyvagal_view: false
     v3:
     - '061'
-  - id: '054'
+  - id: '057'
     title: Emotions and the Body
     concept: Телесни профили на емоциите и телесна обратна връзка
     question: Има ли всяка емоция собствен телесен профил и как сигналите от тялото участват в това какво чувстваме?
     prerequisites:
-    - '053'
+    - '056'
     related: []
     polyvagal_view: true
     v3:
     - '062'
-  - id: '055'
+  - id: '058'
     title: Approach, Avoidance, Reward and Habit
     concept: Мотивация, награда и навици
     question: Как мозъкът ни насочва към възможности и далеч от заплахи, защо да искаш нещо и да ти харесва са различни процеси и как повтореното поведение става
       автоматично?
     prerequisites:
-    - '053'
+    - '056'
     related:
     - '012'
     polyvagal_view: false
     v3:
     - '063'
-  - id: '056'
+  - id: '059'
     title: Emotion Regulation
     concept: Регулация на емоциите
     question: По какви пътища — телесни и мисловни — може да се промени една емоционална реакция?
     prerequisites:
-    - '054'
+    - '057'
     - '042'
     related:
     - '005'
-    - '079'
+    - '082'
     polyvagal_view: false
     v3:
     - '064'
@@ -742,7 +780,7 @@ parts:
   roman: VII
   title: Learning and Change
   lessons:
-  - id: '057'
+  - id: '060'
     title: Habituation and Sensitization
     concept: Пластичност, привикване и сенсибилизация
     question: Как опитът променя нервната система и защо повторението понякога намалява, а понякога засилва реакцията?
@@ -750,51 +788,51 @@ parts:
     - '039'
     related:
     - '047'
-    - '068'
+    - '071'
     polyvagal_view: false
     v3:
     - '065'
-  - id: '058'
+  - id: '061'
     title: Learning Fear
     concept: Асоциативно учене и учене на страх
     question: Как тялото научава кои събития вървят заедно и как неутрален сигнал започва да задейства защитни реакции?
     prerequisites:
-    - '057'
+    - '060'
     - '041'
     related:
     - '006'
     polyvagal_view: true
     v3:
     - '066'
-  - id: '059'
+  - id: '062'
     title: Generalization
     concept: Генерализация на научени реакции
     question: Защо научена реакция се появява и в ситуации, които само приличат на първоначалната?
     prerequisites:
-    - '058'
+    - '061'
     related:
     - '015'
     polyvagal_view: false
     v3:
     - '067'
-  - id: '060'
+  - id: '063'
     title: Extinction and Learning Safety
     concept: Угасване и сигнали за безопасност
     question: Как тялото научава, че нещо вече е безопасно, и защо старият страх може да се върне?
     prerequisites:
-    - '059'
+    - '062'
     related:
     - '006'
-    - '079'
+    - '082'
     polyvagal_view: true
     v3:
     - '068'
-  - id: '061'
+  - id: '064'
     title: 'When Effort Fails: Futility and Adaptation'
     concept: Научена безпомощност (преразгледана) и адаптация
     question: Какво става в мозъка и тялото, когато усилията не променят нищо, и как се научава, че имаме контрол?
     prerequisites:
-    - '060'
+    - '063'
     - '042'
     related:
     - '011'
@@ -803,17 +841,17 @@ parts:
     - Neufeld
     v3:
     - '069'
-  - id: '062'
+  - id: '065'
     title: 'Traumatic Stress: What Changes in the Body'
     concept: Биология на травматичния стрес
     question: Какво се променя в мозъка и тялото след травматично преживяване, защо при едни хора остава, а при други отшумява, и какво от „Тялото помни“ е подкрепено
       от данните?
     prerequisites:
-    - '061'
-    - '059'
+    - '064'
+    - '062'
     - '011'
     related:
-    - '069'
+    - '072'
     polyvagal_view: false
     lenses:
     - van der Kolk
@@ -824,7 +862,7 @@ parts:
   roman: VIII
   title: Development Across the Lifespan
   lessons:
-  - id: '063'
+  - id: '066'
     title: Before and at Birth
     concept: Пренатално развитие и адаптация при раждане
     question: Как се изграждат автономните пътища преди раждането и какво трябва да превключи в първите минути след него?
@@ -836,105 +874,105 @@ parts:
     - '071'
     details:
     - A3
-  - id: '064'
+  - id: '067'
     title: The Infant’s Regulation
     concept: Автономна регулация при кърмачето
     question: Как регулира тялото си бебето и защо зависи толкова от възрастния?
     prerequisites:
-    - '063'
+    - '066'
     related:
-    - '078'
+    - '081'
     polyvagal_view: true
     v3:
     - '072'
-  - id: '065'
+  - id: '068'
     title: Maturation of Heart and Breath Control
     concept: Съзряване на сърдечно-дихателната регулация
     question: Как се развиват контролът на сърцето и дишането и дихателната синусова аритмия след раждането?
     prerequisites:
-    - '064'
+    - '067'
     - '005'
     related:
     - '007'
     polyvagal_view: true
     v3:
     - '073'
-  - id: '066'
+  - id: '069'
     title: Early Reflexes and Sensory-Motor Development
     concept: Ранни рефлекси и сензомоторно развитие
     question: Какво показват ранните рефлекси, как движението участва в развитието на регулацията и какво от популярните твърдения за „задържани рефлекси“ е доказано?
     prerequisites:
-    - '064'
+    - '067'
     related: []
     polyvagal_view: false
     v3:
     - '074'
-  - id: '067'
+  - id: '070'
     title: Temperament
     concept: Темперамент и физиологична реактивност
     question: Защо децата се раждат с различна реактивност и колко устойчиви са тези разлики?
     prerequisites:
-    - '064'
+    - '067'
     related:
-    - '070'
+    - '073'
     polyvagal_view: false
     v3:
     - '075'
-  - id: '068'
+  - id: '071'
     title: Sensitive Periods
     concept: Чувствителни периоди
     question: Има ли периоди, в които опитът оставя по-дълбоки следи, и какво означава това?
     prerequisites:
-    - '057'
-    - '067'
+    - '060'
+    - '070'
     related: []
     polyvagal_view: false
     v3:
     - '076'
-  - id: '069'
+  - id: '072'
     title: 'Epigenetics: How Experience Marks the Body'
     concept: Епигенетика
     question: Как опитът променя активността на гените и какво от твърдението, че „травмата се унаследява“, е доказано?
     prerequisites:
-    - '068'
+    - '071'
     related:
-    - '062'
-    - '077'
+    - '065'
+    - '080'
     polyvagal_view: false
     v3:
     - '077'
-  - id: '070'
+  - id: '073'
     title: 'Why People Differ: Sensitivity and Differential Susceptibility'
     concept: Индивидуални различия и диференцирана чувствителност
     question: Защо едни хора реагират по-силно от други, защо същата чувствителност е уязвимост при лоши условия и предимство при добри, и колко от това е вродено?
     prerequisites:
-    - '067'
-    - '069'
-    related:
+    - '070'
     - '072'
-    - '062'
+    related:
+    - '075'
+    - '065'
     - '051'
     polyvagal_view: false
     v3:
     - '078'
-  - id: '071'
+  - id: '074'
     title: Development of Self-Regulation
     concept: Развитие на саморегулацията
     question: Как детето преминава от регулация чрез другите към саморегулация?
     prerequisites:
-    - '068'
-    - '064'
+    - '071'
+    - '067'
     related:
-    - '078'
+    - '081'
     polyvagal_view: false
     v3:
     - '079'
-  - id: '072'
+  - id: '075'
     title: Adolescence, Adulthood and Aging
     concept: Автономна регулация през живота
     question: Как се променя автономната регулация в юношеството, зрелостта и старостта?
     prerequisites:
-    - '071'
+    - '074'
     related: []
     polyvagal_view: false
     v3:
@@ -945,7 +983,7 @@ parts:
   roman: IX
   title: Social Regulation
   lessons:
-  - id: '073'
+  - id: '076'
     title: Social Signals and the Body
     concept: Социални сигнали и физиологични реакции
     question: Как присъствието и поведението на другите променят телесното ни състояние?
@@ -956,37 +994,37 @@ parts:
     polyvagal_view: true
     v3:
     - '081'
-  - id: '074'
+  - id: '077'
     title: Voice, Face and Gaze
     concept: Глас, лице и поглед
     question: Как интонацията, изражението и погледът носят сигнали за безопасност или заплаха?
     prerequisites:
-    - '073'
+    - '076'
     related:
     - '007'
     - '032'
     polyvagal_view: true
     v3:
     - '082'
-  - id: '075'
+  - id: '078'
     title: Affective Touch and Oxytocin
     concept: Афективно докосване и окситоцин
     question: Какво прави бавното докосване в тялото и какво наистина знаем за окситоцина?
     prerequisites:
-    - '073'
+    - '076'
     related:
     - '013'
-    - '078'
+    - '081'
     polyvagal_view: false
     v3:
     - '083'
-  - id: '076'
+  - id: '079'
     title: Attachment
     concept: Привързаност и търсене на близост
     question: Какво е привързаността биологично и защо търсим близост при стрес?
     prerequisites:
-    - '073'
-    - '064'
+    - '076'
+    - '067'
     related:
     - '013'
     polyvagal_view: false
@@ -994,67 +1032,67 @@ parts:
     - Neufeld
     v3:
     - '084'
-  - id: '077'
+  - id: '080'
     title: Caregiver Responsiveness
     concept: Отзивчивост на грижещия се
     question: Какво точно в отговорите на възрастния оформя регулацията на детето?
     prerequisites:
-    - '076'
+    - '079'
     related: []
     polyvagal_view: false
     v3:
     - '085'
-  - id: '078'
+  - id: '081'
     title: Co-Regulation
     concept: Ко-регулация
     question: Как тялото на възрастния буквално регулира тялото на бебето и как този механизъм продължава и при възрастните?
     prerequisites:
-    - '077'
+    - '080'
     related:
-    - '079'
+    - '082'
     - '015'
     polyvagal_view: true
     v3:
     - '086'
-  - id: '079'
+  - id: '082'
     title: Social Buffering of Stress
     concept: Социално буфериране на стреса
     question: Защо присъствието на близък човек намалява стресовата реакция?
     prerequisites:
-    - '078'
+    - '081'
     - '049'
     related:
     - '014'
     polyvagal_view: true
     v3:
     - '087'
-  - id: '080'
+  - id: '083'
     title: Mismatch and Repair
     concept: Разминаване и възстановяване на контакта
     question: Защо разминаванията в общуването са нормални и какво се случва в тялото при възстановяването?
     prerequisites:
-    - '078'
+    - '081'
     related: []
     polyvagal_view: false
     v3:
     - '088'
-  - id: '081'
+  - id: '084'
     title: Interpersonal Synchrony
     concept: Междуличностна синхронност
     question: Синхронизират ли се телата на хората при взаимодействие и какво означава това?
     prerequisites:
-    - '079'
+    - '082'
     related:
     - '012'
     polyvagal_view: false
     v3:
     - '089'
-  - id: '082'
+  - id: '085'
     title: Social Threat and Exclusion
     concept: Социална заплаха и изключване
     question: Как тялото реагира на отхвърляне и оценка от другите?
     prerequisites:
-    - '073'
+    - '076'
     - '048'
     related:
     - '047'
@@ -1156,7 +1194,7 @@ appendix:
   prerequisites: []
   related:
   - '014'
-  - '056'
+  - '059'
   polyvagal_view: true
   v3:
   - '013'

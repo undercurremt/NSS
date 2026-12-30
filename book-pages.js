@@ -205,127 +205,139 @@ window.BOOK_PAGES = [
     "label": "051 Capacity Under Load: Why We Cope One Day and Snap the Next"
   },
   {
-    "file": "part-06/lesson_052_core_affect.md",
-    "label": "052 Core Affect: Valence and Arousal"
+    "file": "part-05/lesson_052_when_thinking_is_hard.md",
+    "label": "052 When Thinking Is Hard: Brain Fog"
   },
   {
-    "file": "part-06/lesson_053_what_is_an_emotion.md",
-    "label": "053 What Is an Emotion? Competing Theories"
+    "file": "part-05/lesson_053_when_everything_looks_bad.md",
+    "label": "053 When Everything Looks Bad: Negativity and State"
   },
   {
-    "file": "part-06/lesson_054_emotions_and_the_body.md",
-    "label": "054 Emotions and the Body"
+    "file": "part-05/lesson_054_complaining.md",
+    "label": "054 Complaining: When It Helps and When It Keeps the Tension Going"
   },
   {
-    "file": "part-06/lesson_055_approach_avoidance_reward_habit.md",
-    "label": "055 Approach, Avoidance, Reward and Habit"
+    "file": "part-06/lesson_055_core_affect.md",
+    "label": "055 Core Affect: Valence and Arousal"
   },
   {
-    "file": "part-06/lesson_056_emotion_regulation.md",
-    "label": "056 Emotion Regulation"
+    "file": "part-06/lesson_056_what_is_an_emotion.md",
+    "label": "056 What Is an Emotion? Competing Theories"
   },
   {
-    "file": "part-07/lesson_057_habituation_and_sensitization.md",
-    "label": "057 Habituation and Sensitization"
+    "file": "part-06/lesson_057_emotions_and_the_body.md",
+    "label": "057 Emotions and the Body"
   },
   {
-    "file": "part-07/lesson_058_learning_fear.md",
-    "label": "058 Learning Fear"
+    "file": "part-06/lesson_058_approach_avoidance_reward_habit.md",
+    "label": "058 Approach, Avoidance, Reward and Habit"
   },
   {
-    "file": "part-07/lesson_059_generalization.md",
-    "label": "059 Generalization"
+    "file": "part-06/lesson_059_emotion_regulation.md",
+    "label": "059 Emotion Regulation"
   },
   {
-    "file": "part-07/lesson_060_extinction_and_learning_safety.md",
-    "label": "060 Extinction and Learning Safety"
+    "file": "part-07/lesson_060_habituation_and_sensitization.md",
+    "label": "060 Habituation and Sensitization"
   },
   {
-    "file": "part-07/lesson_061_when_effort_fails.md",
-    "label": "061 When Effort Fails: Futility and Adaptation"
+    "file": "part-07/lesson_061_learning_fear.md",
+    "label": "061 Learning Fear"
   },
   {
-    "file": "part-07/lesson_062_traumatic_stress.md",
-    "label": "062 Traumatic Stress: What Changes in the Body"
+    "file": "part-07/lesson_062_generalization.md",
+    "label": "062 Generalization"
   },
   {
-    "file": "part-08/lesson_063_before_and_at_birth.md",
-    "label": "063 Before and at Birth"
+    "file": "part-07/lesson_063_extinction_and_learning_safety.md",
+    "label": "063 Extinction and Learning Safety"
   },
   {
-    "file": "part-08/lesson_064_the_infants_regulation.md",
-    "label": "064 The Infant's Regulation"
+    "file": "part-07/lesson_064_when_effort_fails.md",
+    "label": "064 When Effort Fails: Futility and Adaptation"
   },
   {
-    "file": "part-08/lesson_065_maturation_of_heart_and_breath_control.md",
-    "label": "065 Maturation of Heart and Breath Control"
+    "file": "part-07/lesson_065_traumatic_stress.md",
+    "label": "065 Traumatic Stress: What Changes in the Body"
   },
   {
-    "file": "part-08/lesson_066_early_reflexes.md",
-    "label": "066 Early Reflexes and Sensory-Motor Development"
+    "file": "part-08/lesson_066_before_and_at_birth.md",
+    "label": "066 Before and at Birth"
   },
   {
-    "file": "part-08/lesson_067_temperament.md",
-    "label": "067 Temperament"
+    "file": "part-08/lesson_067_the_infants_regulation.md",
+    "label": "067 The Infant's Regulation"
   },
   {
-    "file": "part-08/lesson_068_sensitive_periods.md",
-    "label": "068 Sensitive Periods"
+    "file": "part-08/lesson_068_maturation_of_heart_and_breath_control.md",
+    "label": "068 Maturation of Heart and Breath Control"
   },
   {
-    "file": "part-08/lesson_069_epigenetics.md",
-    "label": "069 Epigenetics: How Experience Marks the Body"
+    "file": "part-08/lesson_069_early_reflexes.md",
+    "label": "069 Early Reflexes and Sensory-Motor Development"
   },
   {
-    "file": "part-08/lesson_070_why_people_differ.md",
-    "label": "070 Why People Differ: Sensitivity and Differential Susceptibility"
+    "file": "part-08/lesson_070_temperament.md",
+    "label": "070 Temperament"
   },
   {
-    "file": "part-08/lesson_071_development_of_self_regulation.md",
-    "label": "071 Development of Self-Regulation"
+    "file": "part-08/lesson_071_sensitive_periods.md",
+    "label": "071 Sensitive Periods"
   },
   {
-    "file": "part-08/lesson_072_adolescence_adulthood_aging.md",
-    "label": "072 Adolescence, Adulthood and Aging"
+    "file": "part-08/lesson_072_epigenetics.md",
+    "label": "072 Epigenetics: How Experience Marks the Body"
   },
   {
-    "file": "part-09/lesson_073_social_signals_and_the_body.md",
-    "label": "073 Social Signals and the Body"
+    "file": "part-08/lesson_073_why_people_differ.md",
+    "label": "073 Why People Differ: Sensitivity and Differential Susceptibility"
   },
   {
-    "file": "part-09/lesson_074_voice_face_and_gaze.md",
-    "label": "074 Voice, Face and Gaze"
+    "file": "part-08/lesson_074_development_of_self_regulation.md",
+    "label": "074 Development of Self-Regulation"
   },
   {
-    "file": "part-09/lesson_075_affective_touch_and_oxytocin.md",
-    "label": "075 Affective Touch and Oxytocin"
+    "file": "part-08/lesson_075_adolescence_adulthood_aging.md",
+    "label": "075 Adolescence, Adulthood and Aging"
   },
   {
-    "file": "part-09/lesson_076_attachment.md",
-    "label": "076 Attachment"
+    "file": "part-09/lesson_076_social_signals_and_the_body.md",
+    "label": "076 Social Signals and the Body"
   },
   {
-    "file": "part-09/lesson_077_caregiver_responsiveness.md",
-    "label": "077 Caregiver Responsiveness"
+    "file": "part-09/lesson_077_voice_face_and_gaze.md",
+    "label": "077 Voice, Face and Gaze"
   },
   {
-    "file": "part-09/lesson_078_co_regulation.md",
-    "label": "078 Co-Regulation"
+    "file": "part-09/lesson_078_affective_touch_and_oxytocin.md",
+    "label": "078 Affective Touch and Oxytocin"
   },
   {
-    "file": "part-09/lesson_079_social_buffering.md",
-    "label": "079 Social Buffering of Stress"
+    "file": "part-09/lesson_079_attachment.md",
+    "label": "079 Attachment"
   },
   {
-    "file": "part-09/lesson_080_mismatch_and_repair.md",
-    "label": "080 Mismatch and Repair"
+    "file": "part-09/lesson_080_caregiver_responsiveness.md",
+    "label": "080 Caregiver Responsiveness"
   },
   {
-    "file": "part-09/lesson_081_interpersonal_synchrony.md",
-    "label": "081 Interpersonal Synchrony"
+    "file": "part-09/lesson_081_co_regulation.md",
+    "label": "081 Co-Regulation"
   },
   {
-    "file": "part-09/lesson_082_social_threat_and_exclusion.md",
-    "label": "082 Social Threat and Exclusion"
+    "file": "part-09/lesson_082_social_buffering.md",
+    "label": "082 Social Buffering of Stress"
+  },
+  {
+    "file": "part-09/lesson_083_mismatch_and_repair.md",
+    "label": "083 Mismatch and Repair"
+  },
+  {
+    "file": "part-09/lesson_084_interpersonal_synchrony.md",
+    "label": "084 Interpersonal Synchrony"
+  },
+  {
+    "file": "part-09/lesson_085_social_threat_and_exclusion.md",
+    "label": "085 Social Threat and Exclusion"
   }
 ]

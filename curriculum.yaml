@@ -1013,10 +1013,12 @@ parts:
   - id: '068'
     title: Before and at Birth
     concept: Пренатално развитие и адаптация при раждане
-    question: Как се изграждат автономните пътища преди раждането и какво трябва да превключи в първите минути след него?
+    question: Какво прави тялото на бебето при раждането и определя ли то живота му?
     prerequisites:
     - '004'
-    related: []
+    related:
+    - '066'
+    - '069'
     polyvagal_view: false
     v3:
     - '071'
@@ -1025,43 +1027,52 @@ parts:
   - id: '069'
     title: The Infant’s Regulation
     concept: Автономна регулация при кърмачето
-    question: Как регулира тялото си бебето и защо зависи толкова от възрастния?
+    question: Защо бебето не може да се успокои само и какво помага на него и на родителя?
     prerequisites:
     - '068'
     related:
+    - '050'
+    - '068'
     - '083'
-    polyvagal_view: true
+    - '085'
+    polyvagal_view: false
     v3:
     - '072'
   - id: '070'
     title: Maturation of Heart and Breath Control
     concept: Съзряване на сърдечно-дихателната регулация
-    question: Как се развиват контролът на сърцето и дишането и дихателната синусова аритмия след раждането?
+    question: Защо бебето диша на пресекулки и кое е нормално за възрастта му?
     prerequisites:
     - '069'
     - '005'
     related:
+    - '005'
     - '007'
-    polyvagal_view: true
+    - '069'
+    polyvagal_view: false
     v3:
     - '073'
   - id: '071'
     title: Early Reflexes and Sensory-Motor Development
     concept: Ранни рефлекси и сензомоторно развитие
-    question: Какво показват ранните рефлекси, как движението участва в развитието на регулацията и какво от популярните твърдения за „задържани рефлекси“ е доказано?
+    question: Какво показват рефлексите на бебето и вярно ли е, че „задържаните рефлекси“ пречат на ученето?
     prerequisites:
     - '069'
-    related: []
+    related:
+    - '027'
+    - '069'
     polyvagal_view: false
     v3:
     - '074'
   - id: '072'
     title: Temperament
     concept: Темперамент и физиологична реактивност
-    question: Защо децата се раждат с различна реактивност и колко устойчиви са тези разлики?
+    question: Защо едно дете тръгва към новото, а друго се отдръпва, и какво му помага?
     prerequisites:
     - '069'
     related:
+    - '043'
+    - '067'
     - '075'
     polyvagal_view: false
     v3:
@@ -1069,22 +1080,26 @@ parts:
   - id: '073'
     title: Sensitive Periods
     concept: Чувствителни периоди
-    question: Има ли периоди, в които опитът оставя по-дълбоки следи, и какво означава това?
+    question: Вярно ли е, че първите три години решават всичко?
     prerequisites:
     - '061'
     - '072'
-    related: []
+    related:
+    - '061'
+    - '069'
+    - '081'
     polyvagal_view: false
     v3:
     - '076'
   - id: '074'
     title: 'Epigenetics: How Experience Marks the Body'
     concept: Епигенетика
-    question: Как опитът променя активността на гените и какво от твърдението, че „травмата се унаследява“, е доказано?
+    question: Вярно ли е, че травмата се унаследява?
     prerequisites:
     - '073'
     related:
-    - '066'
+    - '067'
+    - '073'
     - '082'
     polyvagal_view: false
     v3:
@@ -1092,36 +1107,46 @@ parts:
   - id: '075'
     title: 'Why People Differ: Sensitivity and Differential Susceptibility'
     concept: Индивидуални различия и диференцирана чувствителност
-    question: Защо едни хора реагират по-силно от други, защо същата чувствителност е уязвимост при лоши условия и предимство при добри, и колко от това е вродено?
+    question: Защо едно и също преживяване засяга двама души различно?
     prerequisites:
     - '072'
     - '074'
     related:
-    - '077'
-    - '066'
+    - '043'
     - '050'
+    - '066'
+    - '072'
     polyvagal_view: false
     v3:
     - '078'
   - id: '076'
     title: Development of Self-Regulation
     concept: Развитие на саморегулацията
-    question: Как детето преминава от регулация чрез другите към саморегулация?
+    question: Защо детето знае правилото, а не го спазва, и как се научава да се спира?
     prerequisites:
     - '073'
     - '069'
     related:
+    - '014'
+    - '050'
+    - '060'
     - '083'
+    - '084'
     polyvagal_view: false
     v3:
     - '079'
   - id: '077'
     title: Adolescence, Adulthood and Aging
     concept: Автономна регулация през живота
-    question: Как се променя автономната регулация в юношеството, зрелостта и старостта?
+    question: Какво се променя в тялото на петнайсет, на петдесет и на осемдесет?
     prerequisites:
     - '076'
-    related: []
+    related:
+    - '023'
+    - '034'
+    - '049'
+    - '051'
+    - '076'
     polyvagal_view: false
     v3:
     - '080'

@@ -369,71 +369,75 @@ window.BOOK_PAGES = [
     "label": "092 Tantrums, Hitting and Biting"
   },
   {
-    "file": "part-10/lesson_093_the_quiet_child.md",
-    "label": "093 The Quiet Child"
+    "file": "part-10/lesson_093_when_a_consequence_makes_it_worse.md",
+    "label": "093 When a Consequence Makes It Worse"
   },
   {
-    "file": "part-10/lesson_094_an_ordinary_day.md",
-    "label": "094 An Ordinary Day with a Child"
+    "file": "part-10/lesson_094_the_quiet_child.md",
+    "label": "094 The Quiet Child"
   },
   {
-    "file": "part-10/lesson_095_fears_and_tummy_aches.md",
-    "label": "095 Fears and Tummy Aches"
+    "file": "part-10/lesson_095_an_ordinary_day.md",
+    "label": "095 An Ordinary Day with a Child"
   },
   {
-    "file": "part-10/lesson_096_brothers_and_sisters.md",
-    "label": "096 Brothers and Sisters"
+    "file": "part-10/lesson_096_fears_and_tummy_aches.md",
+    "label": "096 Fears and Tummy Aches"
   },
   {
-    "file": "part-10/lesson_097_school_mistakes_and_praise.md",
-    "label": "097 School, Mistakes and Praise"
+    "file": "part-10/lesson_097_brothers_and_sisters.md",
+    "label": "097 Brothers and Sisters"
   },
   {
-    "file": "part-10/lesson_098_teasing_and_exclusion.md",
-    "label": "098 Teasing and Exclusion Among Children"
+    "file": "part-10/lesson_098_school_mistakes_and_praise.md",
+    "label": "098 School, Mistakes and Praise"
   },
   {
-    "file": "part-10/lesson_099_when_things_are_hard_at_home.md",
-    "label": "099 When Things Are Hard at Home"
+    "file": "part-10/lesson_099_teasing_and_exclusion.md",
+    "label": "099 Teasing and Exclusion Among Children"
   },
   {
-    "file": "part-11/lesson_100_uncertainty_and_change.md",
-    "label": "100 Uncertainty and Change"
+    "file": "part-10/lesson_100_when_things_are_hard_at_home.md",
+    "label": "100 When Things Are Hard at Home"
   },
   {
-    "file": "part-11/lesson_101_anger_and_boundaries.md",
-    "label": "101 Anger and Boundaries"
+    "file": "part-11/lesson_101_uncertainty_and_change.md",
+    "label": "101 Uncertainty and Change"
   },
   {
-    "file": "part-11/lesson_102_when_two_people_argue.md",
-    "label": "102 When Two People Argue"
+    "file": "part-11/lesson_102_anger_and_boundaries.md",
+    "label": "102 Anger and Boundaries"
   },
   {
-    "file": "part-11/lesson_103_grief_and_loss.md",
-    "label": "103 Grief and Loss"
+    "file": "part-11/lesson_103_when_two_people_argue.md",
+    "label": "103 When Two People Argue"
   },
   {
-    "file": "part-11/lesson_104_loneliness.md",
-    "label": "104 Loneliness"
+    "file": "part-11/lesson_104_grief_and_loss.md",
+    "label": "104 Grief and Loss"
   },
   {
-    "file": "part-11/lesson_105_depression.md",
-    "label": "105 Depression"
+    "file": "part-11/lesson_105_loneliness.md",
+    "label": "105 Loneliness"
   },
   {
-    "file": "part-11/lesson_106_dependencies.md",
-    "label": "106 Caffeine, Alcohol, Nicotine and Other Dependencies"
+    "file": "part-11/lesson_106_depression.md",
+    "label": "106 Depression"
   },
   {
-    "file": "part-11/lesson_107_hormonal_changes.md",
-    "label": "107 Hormonal Changes"
+    "file": "part-11/lesson_107_dependencies.md",
+    "label": "107 Caffeine, Alcohol, Nicotine and Other Dependencies"
   },
   {
-    "file": "part-11/lesson_108_how_to_find_help.md",
-    "label": "108 How to Find Help"
+    "file": "part-11/lesson_108_hormonal_changes.md",
+    "label": "108 Hormonal Changes"
   },
   {
-    "file": "part-11/lesson_109_understanding_the_person_in_front_of_you.md",
-    "label": "109 Understanding the Person in Front of You"
+    "file": "part-11/lesson_109_how_to_find_help.md",
+    "label": "109 How to Find Help"
+  },
+  {
+    "file": "part-11/lesson_110_understanding_the_person_in_front_of_you.md",
+    "label": "110 Understanding the Person in Front of You"
   }
 ]

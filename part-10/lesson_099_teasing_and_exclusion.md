@@ -1,7 +1,7 @@
-# Lesson 098 — Teasing and Exclusion Among Children
+# Lesson 099 — Teasing and Exclusion Among Children
 
 **Основна концепция:** Подигравки и тормоз  
-**Предпоставки:** Lessons 087 — Social Threat and Exclusion, 095 — Fears and Tummy Aches  
+**Предпоставки:** Lessons 087 — Social Threat and Exclusion, 096 — Fears and Tummy Aches  
 **Свързани уроци:** Lessons 053, 088
 
 ---
@@ -126,7 +126,7 @@
 
 Тормозът се повтаря, а единият е по-слаб. Може да е и мълчание. Детето често не казва, защото се срамува или се страхува да не стане по-лошо. Помага да го изслушаме, да съберем факти, да говорим с училището и да му помогнем да има поне един приятел. А децата, които гледат, могат да променят много.
 
-**Следва:** Lesson 099 — When Things Are Hard at Home. Какво да кажем на детето при спорове, раздяла или болест.
+**Следва:** Lesson 100 — When Things Are Hard at Home. Какво да кажем на детето при спорове, раздяла или болест.
 
 ---
 

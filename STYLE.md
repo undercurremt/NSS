@@ -8,6 +8,7 @@ Reference lessons: `part-01/lesson_001` to `lesson_005`. They set the tone. Wher
 ## Language rules (v4)
 
 - **No metaphors and no aphorisms.** No reaction that „waits“, knowledge that „changes fast“, signals that „travel a road“.
+- **Check every lesson for figurative wording before publishing,** including headings, tables, quiz answers and the „Накратко“ section. Typical slips: „X тежи“ (→ „X е важно“), „X говори за / казва“ (→ „X показва“), „кръг“ and „върти се“ for a repeating pattern (→ name what causes what), „оставя следи“ (→ „има последици“), „стига до детето“ (→ „детето разбира“), „спирачка / газ / ключ“ for nerves, „спирка / станция“ for brain areas. Fixed Bulgarian expressions that readers no longer notice („свива ми се стомахът“) are fine inside a character's speech.
 - **Every sentence says who or what, does what, and what follows.** Write „раменете му се повдигат, преди да е разбрал какъв е звукът“, not „първо се е променило тялото“.
 - **Name the body part and the change.** Not „нещо се променя“ or „тялото реагира“ when the pulse, the hands or the breathing can be named.
 - **Keep a biological detail only if it explains something that can be felt or noticed.** Everything else goes to `appendix/`.

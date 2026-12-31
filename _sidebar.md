@@ -96,6 +96,10 @@
   * [086 Interpersonal Synchrony](/part-09/lesson_086_interpersonal_synchrony.md)
   * [087 Social Threat and Exclusion](/part-09/lesson_087_social_threat_and_exclusion.md)
   * [088 Shame and Appeasement](/part-09/lesson_088_shame_and_appeasement.md)
+* **Част X — Децата във всекидневието**
+  * [089 When We Correct a Child](/part-10/lesson_089_when_we_correct_a_child.md)
+  * [090 When We Raise Our Voice](/part-10/lesson_090_when_we_raise_our_voice.md)
+  * [091 Repair: What to Do Afterwards](/part-10/lesson_091_repair_what_to_do_afterwards.md)
 * **Приложение — за справка**
   * [A1 Homeostasis, Feedback and Reflexes](/appendix/A1_homeostasis_feedback_reflexes.md)
   * [A2 The Sympathetic Nervous System](/appendix/A2_the_sympathetic_nervous_system.md)

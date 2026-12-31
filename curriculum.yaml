@@ -1242,10 +1242,17 @@ parts:
   - id: '085'
     title: Mismatch and Repair
     concept: Разминаване и възстановяване на контакта
-    question: Защо разминаванията в общуването са нормални и какво се случва в тялото при възстановяването?
+    question: Защо разминаванията между близки хора са нормални и какво става, когато се поправят?
     prerequisites:
     - '083'
-    related: []
+    related:
+    - '014'
+    - '050'
+    - '069'
+    - '088'
+    - '089'
+    - '090'
+    - '091'
     polyvagal_view: false
     v3:
     - '088'
@@ -1284,6 +1291,55 @@ parts:
     - '066'
     - '081'
     - '085'
+    polyvagal_view: false
+    v3: []
+- number: 10
+  roman: X
+  title: Children in Everyday Life
+  lessons:
+  - id: '089'
+    title: When We Correct a Child
+    concept: Забележка към дете
+    question: Какво стига до детето, когато му правим забележка, и как да я чуе?
+    prerequisites:
+    - '085'
+    - '076'
+    related:
+    - '036'
+    - '072'
+    - '088'
+    - '090'
+    polyvagal_view: false
+    v3: []
+  - id: '090'
+    title: When We Raise Our Voice
+    concept: Повишаване на тон
+    question: Какво става с детето и с нас, когато се развикаме, и кога това е проблем?
+    prerequisites:
+    - '089'
+    - '050'
+    related:
+    - '008'
+    - '027'
+    - '036'
+    - '043'
+    - '063'
+    - '088'
+    - '091'
+    polyvagal_view: false
+    v3: []
+  - id: '091'
+    title: 'Repair: What to Do Afterwards'
+    concept: Поправяне след скарване
+    question: Как да се върнем при детето, след като сме се скарали, и какво да кажем?
+    prerequisites:
+    - '085'
+    - '090'
+    related:
+    - '014'
+    - '076'
+    - '088'
+    - '089'
     polyvagal_view: false
     v3: []
 appendix:

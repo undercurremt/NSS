@@ -351,5 +351,17 @@ window.BOOK_PAGES = [
   {
     "file": "part-09/lesson_088_shame_and_appeasement.md",
     "label": "088 Shame and Appeasement"
+  },
+  {
+    "file": "part-10/lesson_089_when_we_correct_a_child.md",
+    "label": "089 When We Correct a Child"
+  },
+  {
+    "file": "part-10/lesson_090_when_we_raise_our_voice.md",
+    "label": "090 When We Raise Our Voice"
+  },
+  {
+    "file": "part-10/lesson_091_repair_what_to_do_afterwards.md",
+    "label": "091 Repair: What to Do Afterwards"
   }
 ]

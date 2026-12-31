@@ -13,7 +13,7 @@ Reference lessons: `part-01/lesson_001` to `lesson_005`. They set the tone. Wher
 - **Keep a biological detail only if it explains something that can be felt or noticed.** Everything else goes to `appendix/`.
 - **A lesson may open with one person in one concrete situation** and explain the biology through it. The situation is an example, not the cause of the sensation in general.
 
-## Skeleton (v4, used in all 91 lessons)
+## Skeleton (v4, used in all 109 lessons)
 
 ```markdown
 # Lesson NNN — English Title

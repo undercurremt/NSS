@@ -363,5 +363,77 @@ window.BOOK_PAGES = [
   {
     "file": "part-10/lesson_091_repair_what_to_do_afterwards.md",
     "label": "091 Repair: What to Do Afterwards"
+  },
+  {
+    "file": "part-10/lesson_092_tantrums_hitting_and_biting.md",
+    "label": "092 Tantrums, Hitting and Biting"
+  },
+  {
+    "file": "part-10/lesson_093_the_quiet_child.md",
+    "label": "093 The Quiet Child"
+  },
+  {
+    "file": "part-10/lesson_094_an_ordinary_day.md",
+    "label": "094 An Ordinary Day with a Child"
+  },
+  {
+    "file": "part-10/lesson_095_fears_and_tummy_aches.md",
+    "label": "095 Fears and Tummy Aches"
+  },
+  {
+    "file": "part-10/lesson_096_brothers_and_sisters.md",
+    "label": "096 Brothers and Sisters"
+  },
+  {
+    "file": "part-10/lesson_097_school_mistakes_and_praise.md",
+    "label": "097 School, Mistakes and Praise"
+  },
+  {
+    "file": "part-10/lesson_098_teasing_and_exclusion.md",
+    "label": "098 Teasing and Exclusion Among Children"
+  },
+  {
+    "file": "part-10/lesson_099_when_things_are_hard_at_home.md",
+    "label": "099 When Things Are Hard at Home"
+  },
+  {
+    "file": "part-11/lesson_100_uncertainty_and_change.md",
+    "label": "100 Uncertainty and Change"
+  },
+  {
+    "file": "part-11/lesson_101_anger_and_boundaries.md",
+    "label": "101 Anger and Boundaries"
+  },
+  {
+    "file": "part-11/lesson_102_when_two_people_argue.md",
+    "label": "102 When Two People Argue"
+  },
+  {
+    "file": "part-11/lesson_103_grief_and_loss.md",
+    "label": "103 Grief and Loss"
+  },
+  {
+    "file": "part-11/lesson_104_loneliness.md",
+    "label": "104 Loneliness"
+  },
+  {
+    "file": "part-11/lesson_105_depression.md",
+    "label": "105 Depression"
+  },
+  {
+    "file": "part-11/lesson_106_dependencies.md",
+    "label": "106 Caffeine, Alcohol, Nicotine and Other Dependencies"
+  },
+  {
+    "file": "part-11/lesson_107_hormonal_changes.md",
+    "label": "107 Hormonal Changes"
+  },
+  {
+    "file": "part-11/lesson_108_how_to_find_help.md",
+    "label": "108 How to Find Help"
+  },
+  {
+    "file": "part-11/lesson_109_understanding_the_person_in_front_of_you.md",
+    "label": "109 Understanding the Person in Front of You"
   }
 ]

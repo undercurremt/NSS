@@ -1370,6 +1370,253 @@ parts:
     - '089'
     polyvagal_view: false
     v3: []
+  - id: '092'
+    title: Tantrums, Hitting and Biting
+    concept: Тръшкане и удряне
+    question: Какво става с детето, докато се тръшка, и какво да направим?
+    prerequisites:
+    - '076'
+    - '090'
+    related:
+    - '050'
+    - '091'
+    - '093'
+    polyvagal_view: false
+    v3: []
+  - id: '093'
+    title: The Quiet Child
+    concept: Тихото дете
+    question: Как да разберем дали тихото и послушно дете е спокойно, или му е трудно?
+    prerequisites:
+    - '072'
+    - '081'
+    related:
+    - '010'
+    - '043'
+    - '088'
+    - '096'
+    polyvagal_view: false
+    v3: []
+  - id: '094'
+    title: An Ordinary Day with a Child
+    concept: Преминавания през деня
+    question: Защо обикновеният ден с дете е толкова труден и какво може да се промени?
+    prerequisites:
+    - '076'
+    - '089'
+    related:
+    - '051'
+    - '059'
+    - '081'
+    - '095'
+    polyvagal_view: false
+    v3: []
+  - id: '095'
+    title: Fears and Tummy Aches
+    concept: Детски страхове
+    question: Как да помогнем на дете, което го е страх или го боли корем преди училище?
+    prerequisites:
+    - '064'
+    - '067'
+    related:
+    - '028'
+    - '081'
+    - '098'
+    polyvagal_view: false
+    v3: []
+  - id: '096'
+    title: Brothers and Sisters
+    concept: Братя и сестри
+    question: Кога да се намесим, когато децата се карат, и какво става при новото бебе?
+    prerequisites:
+    - '092'
+    - '093'
+    related:
+    - '072'
+    - '085'
+    polyvagal_view: false
+    v3: []
+  - id: '097'
+    title: School, Mistakes and Praise
+    concept: Страх от грешка
+    question: Какво става, когато детето го е страх да сгреши, и как да помогнем?
+    prerequisites:
+    - '089'
+    - '095'
+    related:
+    - '042'
+    - '048'
+    - '052'
+    - '076'
+    polyvagal_view: false
+    v3: []
+  - id: '098'
+    title: Teasing and Exclusion Among Children
+    concept: Подигравки и тормоз
+    question: Как да разберем, че дете е тормозено, и какво да направим?
+    prerequisites:
+    - '087'
+    - '095'
+    related:
+    - '053'
+    - '088'
+    polyvagal_view: false
+    v3: []
+  - id: '099'
+    title: When Things Are Hard at Home
+    concept: Трудни периоди вкъщи
+    question: Какво да кажем на детето, когато вкъщи е трудно?
+    prerequisites:
+    - '085'
+    - '091'
+    related:
+    - '078'
+    - '093'
+    - '102'
+    - '103'
+    - '105'
+    polyvagal_view: false
+    v3: []
+- number: 11
+  roman: XI
+  title: Hard Times and Everyday Adult Life
+  lessons:
+  - id: '100'
+    title: Uncertainty and Change
+    concept: Несигурност и промяна
+    question: Защо чакането изморява повече от лошата новина и какво помага?
+    prerequisites:
+    - '047'
+    - '067'
+    related:
+    - '048'
+    - '049'
+    - '053'
+    - '108'
+    polyvagal_view: false
+    v3: []
+  - id: '101'
+    title: Anger and Boundaries
+    concept: Гняв и граници
+    question: За какво е гневът и как да кажем граница?
+    prerequisites:
+    - '008'
+    - '060'
+    related:
+    - '014'
+    - '050'
+    - '088'
+    - '102'
+    polyvagal_view: false
+    v3: []
+  - id: '102'
+    title: When Two People Argue
+    concept: Спор между близки
+    question: Защо в спора единият настоява, а другият мълчи, и как се излиза от това?
+    prerequisites:
+    - '085'
+    - '101'
+    related:
+    - '010'
+    - '083'
+    - '099'
+    polyvagal_view: false
+    v3: []
+  - id: '103'
+    title: Grief and Loss
+    concept: Скръб
+    question: Какво става след загуба и какво наистина помага?
+    prerequisites:
+    - '033'
+    - '065'
+    related:
+    - '066'
+    - '099'
+    - '105'
+    polyvagal_view: false
+    v3: []
+  - id: '104'
+    title: Loneliness
+    concept: Самота
+    question: Какво ни липсва, когато сме самотни, и откъде да започнем?
+    prerequisites:
+    - '087'
+    related:
+    - '049'
+    - '053'
+    - '084'
+    - '105'
+    polyvagal_view: false
+    v3: []
+  - id: '105'
+    title: Depression
+    concept: Депресия
+    question: По какво депресията се различава от тъгата и умората и какво помага?
+    prerequisites:
+    - '009'
+    - '059'
+    related:
+    - '053'
+    - '055'
+    - '103'
+    - '108'
+    polyvagal_view: false
+    v3: []
+  - id: '106'
+    title: Caffeine, Alcohol, Nicotine and Other Dependencies
+    concept: Зависимости
+    question: Защо това, което ни успокоява бързо, после увеличава напрежението?
+    prerequisites:
+    - '059'
+    related:
+    - '051'
+    - '054'
+    - '060'
+    - '108'
+    polyvagal_view: false
+    v3: []
+  - id: '107'
+    title: Hormonal Changes
+    concept: Хормонални промени
+    question: Как цикълът, раждането и менопаузата променят настроението и съня?
+    prerequisites:
+    - '056'
+    related:
+    - '023'
+    - '067'
+    - '068'
+    - '077'
+    polyvagal_view: false
+    v3: []
+  - id: '108'
+    title: How to Find Help
+    concept: Намиране на помощ
+    question: Към кого да се обърна, какво да кажа и как да разбера, че помага?
+    prerequisites:
+    - '066'
+    - '067'
+    related:
+    - '051'
+    - '064'
+    - '105'
+    polyvagal_view: false
+    v3: []
+  - id: '109'
+    title: Understanding the Person in Front of You
+    concept: Разбиране на другия
+    question: Как да разбера какво става с човека срещу мен, без да гадая?
+    prerequisites:
+    - '050'
+    - '058'
+    - '078'
+    related:
+    - '040'
+    - '053'
+    - '072'
+    - '088'
+    - '101'
+    polyvagal_view: false
+    v3: []
 appendix:
 - id: A1
   title: Homeostasis, Feedback and Reflexes

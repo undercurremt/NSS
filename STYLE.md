@@ -13,30 +13,28 @@ Reference lessons: `part-01/lesson_001` to `lesson_005`. They set the tone. Wher
 - **Keep a biological detail only if it explains something that can be felt or noticed.** Everything else goes to `appendix/`.
 - **A lesson may open with one person in one concrete situation** and explain the biology through it. The situation is an example, not the cause of the sensation in general.
 
-## Skeleton
+## Skeleton (v4, used in all 91 lessons)
 
 ```markdown
 # Lesson NNN — English Title
 
 **Основна концепция:** …  
-**Предпоставки:** Lessons NNN — Title, …        (omit if none)  
-**Свързани уроци:** Lessons NNN, NNN             (omit if none)
+**Предпоставки:** Lessons NNN — Title, …  
+**Свързани уроци:** Lessons NNN, NNN
 
 ---
 
 > **Водещ въпрос:** …?
 
-Intro paragraph: what we know from earlier lessons, what this one adds.
+Opening: one person in one concrete everyday situation.
 
-## 1. … (opening: what the body does when it registers X — no named person, no subjective situation)
-## 2. … (the mechanism, step by step: signal → where it goes → what changes → how fast)
-## 3. …
-## N. Какво можеш да забележиш     (optional: a safe, simple observation that shows the mechanism)
-## N+1. Поливагалната гледна точка (only lessons marked polyvagal_view in curriculum.yaml)
-## N+2. Какво да не бъркаме         (short list, only real misconceptions)
-## N+3. Провери се                  (4–6 questions, answers in <details>)
+## 1. …                          (what happens, in plain sentences; a table where it helps)
+## N. Какво помага               (concrete steps)
+## N. Кога да потърсиш помощ     (doctor / 112 where relevant)
+## N. Какво можеш да забележиш   (a short, safe observation)
+## N. Провери се                 (4 questions, answers in <details>)
 
-## Накратко      (2–4 sentences that answer the guiding question)
+## Накратко
 
 **Следва:** Lesson NNN — Title. One-sentence teaser.
 
@@ -44,6 +42,9 @@ Intro paragraph: what we know from earlier lessons, what this one adds.
 
 ## Източници
 ```
+
+Polyvagal ideas are part of the running text where they help. No separate section and no debate about the theory.
+Never drop or replace an idea without telling the author.
 
 ## Core principle: from the body to the event
 

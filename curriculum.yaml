@@ -1159,47 +1159,58 @@ parts:
   - id: '078'
     title: Social Signals and the Body
     concept: Социални сигнали и физиологични реакции
-    question: Как присъствието и поведението на другите променят телесното ни състояние?
+    question: Как напрежението на един човек стига до друг и какво можем да направим?
     prerequisites:
     - '006'
     - '007'
-    related: []
-    polyvagal_view: true
+    related:
+    - '048'
+    - '067'
+    - '079'
+    - '083'
+    - '084'
+    polyvagal_view: false
     v3:
     - '081'
   - id: '079'
     title: Voice, Face and Gaze
     concept: Глас, лице и поглед
-    question: Как интонацията, изражението и погледът носят сигнали за безопасност или заплаха?
+    question: Какво издават гласът, лицето и погледът и какво не могат да ни кажат?
     prerequisites:
     - '078'
     related:
-    - '007'
     - '032'
-    polyvagal_view: true
+    - '058'
+    - '078'
+    polyvagal_view: false
     v3:
     - '082'
   - id: '080'
     title: Affective Touch and Oxytocin
     concept: Афективно докосване и окситоцин
-    question: Какво прави бавното докосване в тялото и какво наистина знаем за окситоцина?
+    question: Какво прави докосването и вярно ли е това, което се говори за „хормона на любовта“?
     prerequisites:
     - '078'
     related:
     - '013'
-    - '083'
+    - '043'
+    - '066'
+    - '084'
     polyvagal_view: false
     v3:
     - '083'
   - id: '081'
     title: Attachment
     concept: Привързаност и търсене на близост
-    question: Какво е привързаността биологично и защо търсим близост при стрес?
+    question: Защо, когато ни е страх, търсим определен човек, и какво става, когато го няма?
     prerequisites:
     - '078'
     - '069'
     related:
-    - '013'
+    - '057'
+    - '067'
+    - '069'
+    - '089'
     polyvagal_view: false
     lenses:
     - Neufeld
@@ -1208,35 +1219,45 @@ parts:
   - id: '082'
     title: Caregiver Responsiveness
     concept: Отзивчивост на грижещия се
-    question: Какво точно в отговорите на възрастния оформя регулацията на детето?
+    question: Колко трябва да отговаряме на детето, за да е добре?
     prerequisites:
     - '081'
-    related: []
+    related:
+    - '069'
+    - '074'
+    - '085'
     polyvagal_view: false
     v3:
     - '085'
   - id: '083'
     title: Co-Regulation
     concept: Ко-регулация
-    question: Как тялото на възрастния буквално регулира тялото на бебето и как този механизъм продължава и при възрастните?
+    question: Как един човек помага на друг да се успокои?
     prerequisites:
     - '082'
     related:
-    - '084'
+    - '014'
     - '015'
-    polyvagal_view: true
+    - '049'
+    - '076'
+    - '084'
+    polyvagal_view: false
     v3:
     - '086'
   - id: '084'
     title: Social Buffering of Stress
     concept: Социално буфериране на стреса
-    question: Защо присъствието на близък човек намалява стресовата реакция?
+    question: Кога присъствието на друг човек намалява стреса и кога не?
     prerequisites:
     - '083'
     - '048'
     related:
-    - '014'
-    polyvagal_view: true
+    - '052'
+    - '060'
+    - '064'
+    - '076'
+    - '078'
+    polyvagal_view: false
     v3:
     - '087'
   - id: '085'
@@ -1259,23 +1280,30 @@ parts:
   - id: '086'
     title: Interpersonal Synchrony
     concept: Междуличностна синхронност
-    question: Синхронизират ли се телата на хората при взаимодействие и какво означава това?
+    question: Защо общият ритъм сближава хората и кога не е знак за близост?
     prerequisites:
     - '084'
     related:
+    - '005'
     - '012'
+    - '083'
+    - '085'
     polyvagal_view: false
     v3:
     - '089'
   - id: '087'
     title: Social Threat and Exclusion
     concept: Социална заплаха и изключване
-    question: Как тялото реагира на отхвърляне и оценка от другите?
+    question: Защо отхвърлянето ни засяга толкова силно и какво помага след него?
     prerequisites:
     - '078'
     - '047'
     related:
-    - '045'
+    - '048'
+    - '049'
+    - '053'
+    - '088'
+    - '091'
     polyvagal_view: false
     v3:
     - '090'
